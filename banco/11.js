@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 168,
   "tipo": "unica",
-  "pregunta": "Vas a iniciar el trámite de tu primera licencia. ¿Qué municipalidad te corresponde como regla general?",
+  "pregunta": "Va a solicitar su primera licencia de conducir. Por regla general, ¿en qué comuna debe hacer el trámite?",
   "alternativas": [
-   "La del lugar de nacimiento",
-   "La de la comuna de residencia",
-   "Cualquiera con menor fila"
+   "En la comuna donde nació",
+   "En la comuna donde vive",
+   "En la que tenga menos tiempo de espera"
   ],
   "correcta": 1,
   "explicacion": "El libro indica tramitarla en la comuna donde resides y verificar que otorgue licencias.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "Antes de ir al municipio, ¿qué acreditaciones debes consultar específicamente?",
+  "pregunta": "Va a pedir su primera licencia. ¿Qué documentos le conviene tener listos según lo que pida su municipalidad?",
   "alternativas": [
-   "Contratos de seguro y arriendo de auto",
-   "Propiedad de un auto y SOAP",
-   "Residencia y escolaridad"
+   "Los que acreditan el arriendo y el seguro del auto de examen",
+   "Los que acreditan que es dueño de un auto y que tiene SOAP",
+   "Los que demuestran dónde vive y qué estudios tiene"
   ],
   "correcta": 2,
   "explicacion": "Consulta también si debes reservar hora.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "Además de visión y audición, ¿qué capacidades se evalúan en el municipio?",
+  "pregunta": "Además de revisar su vista y audición, ¿qué otras capacidades le evalúan al solicitar la licencia?",
   "alternativas": [
-   "Fuerza máxima y resistencia",
-   "Velocidad de lectura y escritura",
-   "Reacción y coordinación"
+   "La fuerza muscular y la resistencia física",
+   "La rapidez para leer y escribir",
+   "La capacidad de reacción y la coordinación"
   ],
   "correcta": 2,
   "explicacion": "Son parte de los exámenes previos al otorgamiento.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "¿Qué información usa la Dirección de Tránsito para evaluar idoneidad moral?",
+  "pregunta": "Para evaluar su idoneidad moral, ¿qué antecedentes revisa la Dirección de Tránsito?",
   "alternativas": [
-   "Solo la nota teórica",
-   "Antecedentes y Registro Nacional de Conductores",
-   "La marca del auto de examen"
+   "Solamente el resultado que obtuvo en la prueba teórica",
+   "El informe de antecedentes y el del Registro Nacional de Conductores",
+   "Los datos del vehículo que usará en el examen práctico"
   ],
   "correcta": 1,
   "explicacion": "Se consideran informes oficiales sobre la persona postulante.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "Reprobaste el primer teórico. ¿Cuántas repeticiones tienes dentro del mismo proceso?",
+  "pregunta": "Si reprueba el examen teórico en su primer intento, ¿cuántas veces más puede rendirlo dentro del mismo proceso?",
   "alternativas": [
-   "Una",
-   "Todas las que quepan en el mes",
-   "Dos adicionales"
+   "Una vez más",
+   "Todas las veces que alcance dentro del plazo",
+   "Dos veces más"
   ],
   "correcta": 0,
   "explicacion": "Cada examen dispone de dos oportunidades en total.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "¿Cuál es el plazo ordinario máximo para repetir el examen teórico tras la primera reprobación?",
+  "pregunta": "Después de reprobar por primera vez el examen teórico, ¿qué plazo tiene normalmente para volver a rendirlo?",
   "alternativas": [
-   "25 días corridos",
-   "30 días corridos",
-   "25 días hábiles"
+   "Hasta 25 días corridos",
+   "Hasta 30 días corridos",
+   "Hasta 25 días hábiles"
   ],
   "correcta": 2,
   "explicacion": "Se cuenta desde la primera reprobación.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "Un problema de salud te impide rendir el segundo intento a tiempo. ¿Cuándo solicitas una prórroga justificada?",
+  "pregunta": "Un problema de salud le impide repetir el examen dentro del plazo. ¿Cuándo debe pedir una prórroga a la municipalidad?",
   "alternativas": [
-   "Al iniciar otro proceso",
-   "Antes de vencer el plazo de repetición",
-   "Solo después de la denegación"
+   "Cuando presente los papeles para un nuevo proceso",
+   "Antes de que se cumpla el plazo para repetirlo",
+   "Después de que le denieguen la licencia"
   ],
   "correcta": 1,
   "explicacion": "La municipalidad puede evaluarla si se pidió a tiempo.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 11,
   "pagina": 169,
   "tipo": "unica",
-  "pregunta": "Tu primer proceso completo terminó con denegación. ¿Qué espera indica el libro antes de iniciar el segundo?",
+  "pregunta": "Le denegaron la licencia al terminar su primer proceso de postulación. ¿Cuánto debe esperar antes de iniciar el segundo?",
   "alternativas": [
-   "30 días hábiles",
-   "Seis meses",
-   "Una semana"
+   "Debe esperar 30 días hábiles",
+   "Debe esperar seis meses",
+   "Debe esperar una semana"
   ],
   "correcta": 0,
   "explicacion": "La primera denegación se diferencia de las posteriores.",

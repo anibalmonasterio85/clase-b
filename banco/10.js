@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 150,
   "tipo": "unica",
-  "pregunta": "Llegas a una calle con este símbolo. ¿Qué movimiento está prohibido?",
+  "pregunta": "Llega a la entrada de una calle y encuentra esta señal. ¿Qué le prohíbe hacer?",
   "alternativas": [
-   "Únicamente estacionar",
-   "Ingresar por ese acceso",
-   "Solo seguir de frente en el próximo cruce"
+   "Estacionar en ese lado de la calle",
+   "Entrar a la calle por ese acceso",
+   "Seguir de frente en la próxima intersección"
   ],
   "correcta": 1,
   "explicacion": "La flecha recta tachada indica No entrar.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 150,
   "tipo": "unica",
-  "pregunta": "Tu navegador propone doblar a la izquierda ante este disco. ¿Qué haces?",
+  "pregunta": "El GPS le indica que doble a la izquierda en la esquina donde está esta señal. ¿Qué hace?",
   "alternativas": [
-   "Giro si no vienen vehículos",
-   "Interpreto que solo prohíbe retornar",
-   "Busco una alternativa permitida"
+   "Dobla a la izquierda si ve que no viene nadie",
+   "Dobla a la izquierda porque la señal solo prohíbe virar en U",
+   "Sigue por una ruta que permita llegar sin hacer ese viraje"
   ],
   "correcta": 2,
   "explicacion": "La flecha tachada prohíbe el viraje señalado.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 150,
   "tipo": "unica",
-  "pregunta": "Sigues a un vehículo lento y aparece esta señal. ¿Qué maniobra descartarías?",
+  "pregunta": "Al acercarse a un vehículo que va más lento, encuentra esta señal. ¿Qué maniobra está prohibida?",
   "alternativas": [
-   "Adelantarlo invadiendo el sentido contrario",
-   "Mantenerme detrás en mi pista",
-   "Reducir la velocidad"
+   "Pasarlo cruzando el eje hacia la pista contraria",
+   "Seguir detrás de él por la misma pista",
+   "Bajar la velocidad para aumentar la distancia"
   ],
   "correcta": 0,
   "explicacion": "Los dos autos tachados indican la prohibición de adelantar.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 151,
   "tipo": "unica",
-  "pregunta": "Un pasajero quiere bajar justo frente a este disco. ¿Cómo procedes?",
+  "pregunta": "Un pasajero quiere bajarse justo donde está esta señal. ¿Qué debe hacer usted?",
   "alternativas": [
-   "Puedo parar sin apagar el motor",
-   "Puedo detenerme para que baje",
-   "Debo buscar otro sitio"
+   "Detenerse ahí sin apagar el motor",
+   "Parar ahí solo el tiempo que demore en bajar",
+   "Seguir hasta un lugar donde pueda detenerse"
   ],
   "correcta": 2,
   "explicacion": "La cruz sobre la E prohíbe tanto estacionar como detenerse.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 151,
   "tipo": "unica",
-  "pregunta": "¿Qué representa el número en este letrero rectangular?",
+  "pregunta": "¿Qué indica la cifra que aparece en esta señal de tránsito?",
   "alternativas": [
-   "Una velocidad mínima de 40 km/h",
-   "Un máximo de 40 km/h",
-   "Una separación mínima de 40 m"
+   "Que la velocidad mínima es de 40 km/h",
+   "Que la velocidad máxima es de 40 km/h",
+   "Que debe dejar 40 metros con el vehículo de adelante"
   ],
   "correcta": 0,
   "explicacion": "La leyenda inferior precisa que se trata de un mínimo.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 151,
   "tipo": "unica",
-  "pregunta": "Tu vehículo mide 4,3 m con la carga. ¿Puedes continuar por aquí?",
+  "pregunta": "Con la carga, su vehículo mide 4,3 metros de alto. ¿Puede pasar por el lugar que indica la señal?",
   "alternativas": [
-   "No, sobrepasa el límite vertical",
-   "Sí, la cifra solo limita el ancho",
-   "Sí, es una distancia de seguimiento"
+   "No, supera la altura máxima permitida",
+   "Sí, porque el límite se refiere al ancho del vehículo",
+   "Sí, porque la cifra indica la distancia entre vehículos"
   ],
   "correcta": 0,
   "explicacion": "Las puntas verticales delimitan una altura máxima de 4,2 m.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 151,
   "tipo": "unica",
-  "pregunta": "¿A qué corresponde el límite de dos toneladas representado aquí?",
+  "pregunta": "¿Qué peso limita a dos toneladas la señal que está viendo?",
   "alternativas": [
-   "Al peso por pasajero",
-   "Al peso sobre un eje",
-   "A la carga de todo el convoy"
+   "El peso de la carga sin contar el del vehículo",
+   "El peso que soporta cada eje del vehículo",
+   "El peso total del vehículo y su remolque"
   ],
   "correcta": 1,
   "explicacion": "El dibujo del eje distingue esta señal del límite de peso total.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 151,
   "tipo": "unica",
-  "pregunta": "Al salir de un inmueble ves esta placa negra. ¿Qué circulación indica?",
+  "pregunta": "Va a salir de un estacionamiento a una calle con esta señal. ¿Desde qué direcciones pueden venir vehículos?",
   "alternativas": [
-   "En ambos sentidos",
-   "Solo hacia la derecha",
-   "Cambio de sentido obligatorio"
+   "Desde la derecha y desde la izquierda",
+   "Solo desde su izquierda",
+   "Solo desde su derecha"
   ],
   "correcta": 0,
   "explicacion": "La flecha de dos puntas identifica ambos sentidos.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 152,
   "tipo": "unica",
-  "pregunta": "Te acercas a una isla con esta señal azul. ¿Por dónde la pasas?",
+  "pregunta": "Encuentra esta señal en una isla de tránsito. ¿Por cuál lado debe pasar?",
   "alternativas": [
-   "Por cualquiera de los dos lados",
-   "Por la derecha",
-   "Por la izquierda"
+   "Por el lado que esté más despejado",
+   "Por el lado derecho de la isla",
+   "Por el lado izquierdo de la isla"
   ],
   "correcta": 1,
   "explicacion": "La flecha oblicua marca el lado de paso obligatorio.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 152,
   "tipo": "unica",
-  "pregunta": "En una bifurcación, ¿qué diferencia expresa este disco azul con dos flechas?",
+  "pregunta": "¿Qué le indica esta señal azul al llegar al punto donde se divide la calzada?",
   "alternativas": [
-   "Ambas pistas se cierran",
-   "Se debe retroceder",
-   "Se puede pasar por ambos lados del vértice"
+   "Que las dos pistas se cierran más adelante",
+   "Que debe dar la vuelta y volver por donde venía",
+   "Que puede pasar por cualquiera de los dos lados del vértice"
   ],
   "correcta": 2,
   "explicacion": "Las flechas muestran las dos alternativas de paso.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 152,
   "tipo": "unica",
-  "pregunta": "A pleno día encuentras esta señal. ¿Qué obligación establece?",
+  "pregunta": "Es de día y encuentra esta señal en el camino. ¿Qué le exige hacer?",
   "alternativas": [
-   "Circular con luces encendidas",
-   "Encender las luces de emergencia",
-   "Usar exclusivamente neblineros"
+   "Llevar las luces encendidas mientras circula",
+   "Activar las luces intermitentes de emergencia",
+   "Circular solo con los focos neblineros encendidos"
   ],
   "correcta": 0,
   "explicacion": "El faro dentro del aro rojo ordena llevar iluminación.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 153,
   "tipo": "unica",
-  "pregunta": "¿Qué cambio de trazado anticipas ante este rombo amarillo?",
+  "pregunta": "Al ver esta señal amarilla, ¿qué debe esperar más adelante en el camino?",
   "alternativas": [
-   "Curva cerrada a la derecha",
-   "Viraje obligatorio en el cruce",
-   "Término de una vía sin salida"
+   "Una curva cerrada hacia la derecha",
+   "Un cruce donde es obligatorio virar a la derecha",
+   "El final de una calle sin salida"
   ],
   "correcta": 0,
   "explicacion": "La flecha con ángulo marcado advierte una curva pronunciada.",
@@ -196,11 +196,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 153,
   "tipo": "unica",
-  "pregunta": "En zona expuesta aparece este indicador. ¿Qué perturbación debes prever?",
+  "pregunta": "¿Qué peligro le advierte esta señal al conducir por un tramo abierto de la carretera?",
   "alternativas": [
-   "Empuje lateral del viento",
-   "Pavimento con gravilla",
-   "Paso de aeronaves a baja altura"
+   "Ráfagas de viento que pueden empujar el auto hacia un lado",
+   "Piedras sueltas que pueden saltar desde la calzada",
+   "Aviones que pueden pasar a baja altura sobre el camino"
   ],
   "correcta": 0,
   "explicacion": "La manga de viento advierte sobre ráfagas laterales.",
@@ -212,11 +212,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 153,
   "tipo": "unica",
-  "pregunta": "¿Qué condición anuncia este pictograma antes de un tramo de montaña?",
+  "pregunta": "Va por un camino de montaña y ve esta señal. ¿Qué encontrará más adelante?",
   "alternativas": [
-   "Entrada de camiones por la derecha",
-   "Pendiente fuerte en bajada",
-   "Pérdida de una pista"
+   "Un acceso de camiones por el lado derecho",
+   "Una bajada con pendiente pronunciada",
+   "Una pista que termina al comenzar la pendiente"
   ],
   "correcta": 1,
   "explicacion": "La inclinación del vehículo representa un descenso fuerte.",
@@ -228,11 +228,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 154,
   "tipo": "unica",
-  "pregunta": "Según el dibujo, ¿qué parte del camino se estrecha más adelante?",
+  "pregunta": "Según la señal, ¿por qué lado se hará más angosta la calzada?",
   "alternativas": [
-   "Ambos costados por igual",
-   "El costado izquierdo",
-   "El costado derecho"
+   "Por los dos lados en la misma medida",
+   "Por el lado izquierdo",
+   "Por el lado derecho"
   ],
   "correcta": 2,
   "explicacion": "El trazo derecho se desplaza hacia el eje.",
@@ -244,11 +244,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 154,
   "tipo": "unica",
-  "pregunta": "¿Qué cambio de superficie se aproxima?",
+  "pregunta": "¿Qué encontrará en la calzada después de esta señal?",
   "alternativas": [
-   "Una serie de curvas",
-   "Un badén hundido",
-   "Una elevación transversal"
+   "Varias curvas seguidas en el camino",
+   "Un badén que baja del nivel del pavimento",
+   "Un resalto que sobresale del pavimento"
   ],
   "correcta": 2,
   "explicacion": "El perfil elevado advierte la presencia de un resalto.",
@@ -260,11 +260,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 154,
   "tipo": "unica",
-  "pregunta": "¿Qué tipo de cruce ferroviario debes anticipar al ver este símbolo?",
+  "pregunta": "Se acerca a una línea férrea y ve esta señal. ¿Qué tipo de cruce encontrará?",
   "alternativas": [
-   "A nivel sin barreras",
-   "A nivel con barreras",
-   "A desnivel"
+   "Un cruce a nivel sin barreras",
+   "Un cruce a nivel con barreras",
+   "Un cruce a distinto nivel"
   ],
   "correcta": 0,
   "explicacion": "Los rieles sobre el rombo advierten un cruce sin barreras.",
@@ -276,11 +276,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 155,
   "tipo": "unica",
-  "pregunta": "Circulas por un tramo de sentido único. ¿Qué anuncia este rombo con flechas opuestas?",
+  "pregunta": "Hasta ahora circulaba por una vía de sentido único. ¿Qué le advierte esta señal para el tramo que viene?",
   "alternativas": [
-   "Pista reservada para buses",
-   "Prioridad absoluta para avanzar",
-   "Tránsito en dos sentidos más adelante"
+   "Que una de las pistas será exclusiva para buses",
+   "Que tendrá preferencia sobre todos los que vienen de frente",
+   "Que habrá vehículos circulando en ambos sentidos"
   ],
   "correcta": 2,
   "explicacion": "Es una advertencia de flujos contrapuestos.",
@@ -292,11 +292,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 155,
   "tipo": "unica",
-  "pregunta": "Detrás de árboles ves esta señal con forma de T. ¿Qué trazado anticipa?",
+  "pregunta": "¿Qué forma tendrá el cruce que se aproxima según esta señal?",
   "alternativas": [
-   "Un cruce de cuatro brazos",
-   "Un camino que solo se estrecha",
-   "Mi vía llega a otra transversal"
+   "La calle por la que va continúa al otro lado del cruce",
+   "La calle por la que va se angosta sin llegar a un cruce",
+   "La calle por la que va termina en otra que la cruza"
   ],
   "correcta": 2,
   "explicacion": "La rama vertical termina en la transversal.",
@@ -308,11 +308,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 155,
   "tipo": "unica",
-  "pregunta": "¿Qué elemento debes estar preparado para encontrar después de esta señal?",
+  "pregunta": "Al ver esta señal preventiva, ¿para qué debe prepararse más adelante?",
   "alternativas": [
-   "Un control de peso por eje",
-   "Un paso ferroviario sin barreras",
-   "Un semáforo"
+   "Para pasar por un control de peso por eje",
+   "Para cruzar una línea férrea sin barreras",
+   "Para llegar a un cruce regulado por semáforo"
   ],
   "correcta": 2,
   "explicacion": "Los tres focos anuncian regulación semafórica próxima.",
@@ -324,11 +324,11 @@ banco.push(...[
   "capitulo": 10,
   "pagina": 155,
   "tipo": "unica",
-  "pregunta": "¿Debes detenerte exactamente junto a este rombo que contiene un octágono?",
+  "pregunta": "¿Tiene que detenerse justo donde está esta señal amarilla con un PARE en su interior?",
   "alternativas": [
-   "Solo si voy a doblar",
-   "No, anuncia un PARE más adelante",
-   "Sí, el rombo es la línea de parada"
+   "Solo debe detenerse ahí si tiene pensado virar",
+   "No, le avisa que encontrará una señal PARE más adelante",
+   "Sí, debe detenerse a la altura de la señal amarilla"
   ],
   "correcta": 1,
   "explicacion": "Es un aviso previo. Prepárate para detenerte donde corresponda.",

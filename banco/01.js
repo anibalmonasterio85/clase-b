@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 6,
   "tipo": "unica",
-  "pregunta": "Tu acompañante dice que chocar depende de la suerte. ¿Qué dato debilita esa idea?",
+  "pregunta": "Un amigo le dice que los choques son cuestión de suerte. ¿Qué hecho muestra que el riesgo se puede prever?",
   "alternativas": [
-   "La frecuencia cambia con la lluvia",
-   "Hay autos de distintos tamaños",
-   "Los recorridos tienen distinta longitud"
+   "Cuando llueve se producen más siniestros",
+   "Los vehículos tienen distintos tamaños",
+   "Algunos viajes duran más que otros"
   ],
   "correcta": 0,
   "explicacion": "El riesgo varía con condiciones identificables y modificables.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 6,
   "tipo": "unica",
-  "pregunta": "Un amigo dice que viajar sin cinturón solo le afecta a él. ¿Qué olvida?",
+  "pregunta": "Un pasajero se niega a usar el cinturón porque dice que el único que corre peligro es él. ¿Cómo afecta su decisión al resto de la sociedad?",
   "alternativas": [
-   "La comunidad asume parte de los costos",
-   "Los costos se limitan al deducible",
-   "Solo paga quien iba manejando"
+   "Todos ayudamos a cubrir los costos de un siniestro",
+   "El seguro cubre todos los gastos de la comunidad",
+   "El conductor es el único que asume los gastos"
   ],
   "correcta": 0,
   "explicacion": "Las consecuencias de un siniestro alcanzan a terceros.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 6,
   "tipo": "unica",
-  "pregunta": "¿Qué puede ocultar una estadística que solo distingue entre muertos y lesionados?",
+  "pregunta": "En un informe de tránsito se habla de personas fallecidas y lesionadas. ¿Qué dato puede pasar inadvertido al leer esas cifras?",
   "alternativas": [
-   "La existencia de heridos",
-   "La cantidad de fallecidos",
-   "Discapacidades permanentes"
+   "Cuántas personas sufrieron algún tipo de lesión",
+   "Cuántas personas murieron en los siniestros",
+   "Cuántas personas quedaron con una discapacidad de por vida"
   ],
   "correcta": 2,
   "explicacion": "La categoría de lesionados agrupa daños de muy distinta duración.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 6,
   "tipo": "unica",
-  "pregunta": "¿Por qué intervienen organismos de salud en seguridad vial?",
+  "pregunta": "¿Por qué los siniestros de tránsito son un problema de salud pública?",
   "alternativas": [
-   "Por la magnitud de la mortalidad evitable",
-   "Porque administran las carreteras",
-   "Porque fijan los límites urbanos"
+   "Porque causan muchas muertes que se podrían evitar",
+   "Porque los servicios de salud están a cargo de las rutas",
+   "Porque los hospitales fijan los límites de velocidad"
   ],
   "correcta": 0,
   "explicacion": "La pérdida de vidas constituye un problema de salud pública.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 7,
   "tipo": "unica",
-  "pregunta": "Después de un choque se tramitan seguros. ¿Qué clase de costo supone esa gestión?",
+  "pregunta": "Después de un choque hay que hacer varios trámites con la aseguradora. ¿A qué tipo de costo corresponden esos trámites?",
   "alternativas": [
-   "Material",
-   "Sanitario",
-   "Administrativo"
+   "A un daño material",
+   "A un gasto de salud",
+   "A un costo administrativo"
   ],
   "correcta": 2,
   "explicacion": "Gestionar la cobertura consume recursos administrativos.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 7,
   "tipo": "unica",
-  "pregunta": "Una lesión impide trabajar durante meses. ¿Qué pérdida hay además del gasto médico?",
+  "pregunta": "Una persona lesionada en un choque pasa meses sin poder trabajar. Además de los gastos médicos, ¿qué otra pérdida se produce?",
   "alternativas": [
-   "Valor de la vía",
-   "Prima del seguro obligatorio",
-   "Productividad"
+   "La pérdida de valor del camino donde ocurrió el choque",
+   "La pérdida de la cobertura del seguro obligatorio",
+   "La pérdida de productividad durante su recuperación"
   ],
   "correcta": 2,
   "explicacion": "La recuperación puede interrumpir la actividad laboral.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 7,
   "tipo": "unica",
-  "pregunta": "Al evaluar un siniestro fatal, ¿a quiénes se suele dejar fuera del cálculo económico?",
+  "pregunta": "Al calcular cuánto cuesta un siniestro fatal, ¿qué consecuencia es más difícil de expresar en dinero?",
   "alternativas": [
-   "Servicios que facturan traslados",
-   "Talleres que cobran reparaciones",
-   "Familiares y amistades que sufren la pérdida"
+   "El traslado en ambulancia al hospital",
+   "El trabajo del taller que repara el auto",
+   "El dolor de los familiares y amigos"
   ],
   "correcta": 2,
   "explicacion": "El sufrimiento del entorno es difícil de valorar en dinero.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 8,
   "tipo": "unica",
-  "pregunta": "Para prevenir siniestros en la ciudad, ¿dónde conviene concentrar especial atención?",
+  "pregunta": "Según las cifras del libro, ¿en qué lugares de la ciudad se concentra gran parte de los siniestros de tránsito?",
   "alternativas": [
-   "En los estacionamientos privados",
-   "En los tramos rectos sin cruces",
-   "En los cruces"
+   "En los recintos de estacionamiento",
+   "En las calles rectas sin intersecciones",
+   "En las intersecciones de calles"
   ],
   "correcta": 2,
   "explicacion": "Las intersecciones concentran gran parte de los casos urbanos.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 8,
   "tipo": "unica",
-  "pregunta": "Hay más siniestros urbanos. ¿Dónde registra el libro más fallecimientos?",
+  "pregunta": "Aunque en la ciudad hay más siniestros, ¿en qué tipo de vía se concentra la mayor cantidad de fallecidos en Chile?",
   "alternativas": [
-   "En vías interurbanas",
-   "En calles residenciales",
-   "En zonas escolares"
+   "En las carreteras y autopistas fuera de la ciudad",
+   "En las calles de los barrios residenciales",
+   "En las avenidas de las zonas urbanas"
   ],
   "correcta": 0,
   "explicacion": "Frecuencia y gravedad se distribuyen de forma distinta.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 8,
   "tipo": "unica",
-  "pregunta": "Vuelves de madrugada el fin de semana y hay poco tráfico. ¿Cómo interpretas el riesgo?",
+  "pregunta": "Es la madrugada del domingo y circulan pocos autos. Según las estadísticas, ¿qué debe tener presente al conducir?",
   "alternativas": [
-   "El riesgo se reduce al bajar el flujo",
-   "Es un horario de mayor siniestralidad",
-   "Hay menos riesgo que en un día laboral"
+   "Con poco tránsito el riesgo depende solo de la distancia del viaje",
+   "En esas condiciones suelen ocurrir más siniestros",
+   "A esa hora el riesgo es menor que durante la semana"
   ],
   "correcta": 1,
   "explicacion": "El horario y el escaso flujo también inciden.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 9,
   "tipo": "unica",
-  "pregunta": "Un proyecto supone que nadie cometerá errores. ¿Qué principio pasa por alto?",
+  "pregunta": "Al diseñar un cruce según el enfoque de Sistema Seguro, ¿qué se debe tener en cuenta sobre quienes lo usan?",
   "alternativas": [
-   "La señalización elimina toda equivocación",
-   "El sistema debe tolerar fallas humanas",
-   "El diseño solo importa para camiones"
+   "Que con señales claras dejarán de cometer errores",
+   "Que pueden equivocarse aunque conozcan las normas",
+   "Que los errores solo se producen por falta de experiencia"
   ],
   "correcta": 1,
   "explicacion": "El error es previsible y debe contemplarse al diseñar la vía.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 9,
   "tipo": "unica",
-  "pregunta": "¿A quién incluye la responsabilidad por un sistema vial seguro además de quienes circulan?",
+  "pregunta": "Además de quienes usan las vías, ¿quiénes comparten la responsabilidad de evitar muertes y lesiones graves en el tránsito?",
   "alternativas": [
-   "Solo a los propietarios de autos",
-   "Solo a quienes emiten licencias",
-   "A diseñadores y equipos de atención posterior"
+   "Únicamente los dueños de los vehículos involucrados",
+   "Solo el personal que entrega las licencias de conducir",
+   "Quienes diseñan las vías y quienes atienden las emergencias"
   ],
   "correcta": 2,
   "explicacion": "La protección empieza en el diseño y sigue tras el siniestro.",
@@ -196,11 +196,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 9,
   "tipo": "unica",
-  "pregunta": "Si una barrera de seguridad falla, ¿qué espera el Sistema Seguro de las demás medidas?",
+  "pregunta": "En un Sistema Seguro, si falla una medida de protección, ¿qué función cumplen las demás?",
   "alternativas": [
-   "Que sigan protegiendo",
-   "Que solo registren la falla",
-   "Que dependan de esa misma barrera"
+   "Seguir protegiendo a las personas involucradas",
+   "Servir únicamente para identificar la causa de la falla",
+   "Dejar de actuar hasta que se repare la falla"
   ],
   "correcta": 0,
   "explicacion": "La protección debe mantenerse ante fallas parciales.",
@@ -212,11 +212,11 @@ banco.push(...[
   "capitulo": 1,
   "pagina": 9,
   "tipo": "unica",
-  "pregunta": "Al decidir una velocidad segura, ¿qué límite físico es decisivo?",
+  "pregunta": "Según el Sistema Seguro, ¿qué se debe considerar para fijar una velocidad que reduzca el riesgo de lesiones graves?",
   "alternativas": [
-   "La potencia máxima del motor",
-   "El alcance de la bocina",
-   "La tolerancia del cuerpo al impacto"
+   "La velocidad que alcanzan los autos de menor potencia",
+   "La distancia a la que se oye la bocina de un vehículo",
+   "La fuerza de un impacto que puede resistir el cuerpo humano"
   ],
   "correcta": 2,
   "explicacion": "La energía de un choque puede superar la capacidad humana de resistirlo.",

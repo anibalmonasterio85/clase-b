@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 127,
   "tipo": "unica",
-  "pregunta": "¿Cómo reconoces una mejora de rendimiento energético en recorridos comparables?",
+  "pregunta": "Al comparar dos viajes similares en el mismo auto, ¿qué le indica que mejoró el rendimiento del combustible?",
   "alternativas": [
-   "Aumento el tiempo en ralentí",
-   "Uso más revoluciones para igual distancia",
-   "Recorro más kilómetros por litro"
+   "Dejó el motor más tiempo funcionando en ralentí",
+   "Necesitó más revoluciones para recorrer la misma distancia",
+   "Pudo recorrer más kilómetros con cada litro"
   ],
   "correcta": 2,
   "explicacion": "Aprovechar mejor la energía reduce el combustible necesario.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 127,
   "tipo": "unica",
-  "pregunta": "Antes usabas 100 litros al mes. ¿Qué ahorro orientativo sugieren los estudios citados al aplicar conducción eficiente?",
+  "pregunta": "Antes gastaba 100 litros de combustible al mes. Según los estudios que cita el libro, ¿cuánto podría ahorrar al aplicar técnicas de conducción eficiente?",
   "alternativas": [
-   "10 a 15 litros",
-   "40 a 50 litros",
-   "1 a 2 litros"
+   "Entre 10 y 15 litros mensuales",
+   "Entre 40 y 50 litros mensuales",
+   "Entre 1 y 2 litros mensuales"
   ],
   "correcta": 0,
   "explicacion": "El libro cita una reducción estimada del 10 al 15 %, sin garantizarla.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 128,
   "tipo": "unica",
-  "pregunta": "Dos rutas miden lo mismo pero una tiene tráfico más fluido. ¿Por qué elegirla?",
+  "pregunta": "Dos recorridos tienen la misma distancia. ¿Por qué suele gastar menos combustible si elige el que tiene menos congestión?",
   "alternativas": [
-   "Permite mantener un ritmo más uniforme",
-   "Obliga a mantener el motor encendido más tiempo",
-   "Exige frenar más veces"
+   "Puede mantener una velocidad más pareja",
+   "Pasa más tiempo detenido con el motor encendido",
+   "Necesita acelerar y frenar con más frecuencia"
   ],
   "correcta": 0,
   "explicacion": "Una ruta fluida reduce demoras y variaciones de velocidad.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 128,
   "tipo": "unica",
-  "pregunta": "Tienes tres trámites cercanos entre sí. ¿Cómo reduces kilómetros innecesarios?",
+  "pregunta": "Tiene que hacer varios trámites en el mismo sector de la ciudad. ¿Cómo puede reducir el gasto en combustible?",
   "alternativas": [
-   "Elijo la hora punta",
-   "Los agrupo en una salida planificada",
-   "Vuelvo a casa entre cada trámite"
+   "Haciendo los trámites en la hora de mayor tránsito",
+   "Organizando el recorrido para hacerlos en un solo viaje",
+   "Volviendo a su casa después de cada trámite"
   ],
   "correcta": 1,
   "explicacion": "Preparar el recorrido evita viajes repetidos.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 128,
   "tipo": "unica",
-  "pregunta": "Guardas cajas pesadas en el maletero aunque nunca las necesitas. ¿Cómo afecta al consumo?",
+  "pregunta": "Lleva herramientas pesadas en el maletero todos los días aunque no las ocupa. ¿Cómo influye ese peso en el consumo de combustible?",
   "alternativas": [
-   "Aumenta por el esfuerzo adicional",
-   "Disminuye al ganar estabilidad",
-   "No varía si la ruta es plana"
+   "El consumo sube porque cuesta más mover el auto",
+   "El consumo baja porque el auto queda más estable",
+   "El consumo se mantiene si el camino es plano"
   ],
   "correcta": 0,
   "explicacion": "Transportar masa innecesaria requiere energía.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 129,
   "tipo": "unica",
-  "pregunta": "Viajas por carretera con el portaequipajes de techo vacío. ¿Para qué desmontarlo si no lo usarás?",
+  "pregunta": "Va a viajar por carretera sin equipaje en el techo. ¿Qué ventaja tiene retirar el portaequipajes que no usará?",
   "alternativas": [
-   "Evitar que varíe la presión de inflado",
-   "Reducir la resistencia del aire",
-   "Disminuir el roce de los frenos"
+   "La presión de los neumáticos se mantiene constante",
+   "El aire ofrece menos resistencia al avance del auto",
+   "Se reduce el roce de las pastillas de freno"
   ],
   "correcta": 1,
   "explicacion": "El accesorio altera la aerodinámica incluso sin equipaje.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 129,
   "tipo": "unica",
-  "pregunta": "¿Con qué frecuencia mínima sugiere el capítulo revisar la presión de neumáticos?",
+  "pregunta": "Según las recomendaciones de conducción eficiente, ¿cada cuánto tiempo conviene revisar la presión de los neumáticos como mínimo?",
   "alternativas": [
-   "Una vez por trimestre",
-   "Una vez al mes",
-   "Cada dos semanas"
+   "Una vez cada tres meses",
+   "Una vez cada mes",
+   "Una vez cada dos semanas"
   ],
   "correcta": 2,
   "explicacion": "Además conviene controlarla antes de un viaje largo.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 129,
   "tipo": "unica",
-  "pregunta": "¿Qué efecto estimado tiene circular 5 PSI bajo la presión óptima?",
+  "pregunta": "Si la presión de los neumáticos está 5 PSI por debajo de la recomendada, ¿qué cambio en el consumo de combustible estima el libro?",
   "alternativas": [
-   "Ahorro del 5 %",
-   "Aumento del 3 %",
-   "Consumo idéntico"
+   "Puede disminuir cerca de un 5 %",
+   "Puede aumentar cerca de un 3 %",
+   "Se mantiene sin cambios"
   ],
   "correcta": 1,
   "explicacion": "El neumático bajo exige más esfuerzo para rodar.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 130,
   "tipo": "unica",
-  "pregunta": "El filtro de combustible está obstruido. ¿Qué componente trabaja más para alimentar el motor?",
+  "pregunta": "¿Qué pieza tiene que hacer más esfuerzo para llevar la bencina al motor si el filtro de combustible está tapado?",
   "alternativas": [
-   "El alternador exclusivamente",
-   "La bomba de combustible",
-   "El ventilador interior"
+   "El alternador que carga la batería",
+   "La bomba que impulsa el combustible",
+   "El ventilador que enfría el motor"
   ],
   "correcta": 1,
   "explicacion": "La restricción dificulta el flujo.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 130,
   "tipo": "unica",
-  "pregunta": "¿Por qué un filtro de aire sucio puede perjudicar el rendimiento?",
+  "pregunta": "Cuando el filtro de aire está sucio, ¿por qué el motor puede aprovechar menos el combustible?",
   "alternativas": [
-   "Eleva la presión de las ruedas",
-   "Enfría demasiado el aceite",
-   "Altera la proporción necesaria para la combustión"
+   "Porque aumenta la presión de aire en los neumáticos",
+   "Porque baja demasiado la temperatura del aceite del motor",
+   "Porque entra menos aire del necesario para una buena combustión"
   ],
   "correcta": 2,
   "explicacion": "Sin aire suficiente no se aprovecha bien el combustible.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 130,
   "tipo": "unica",
-  "pregunta": "Enciendes un auto moderno con inyección electrónica. ¿Qué haces con el acelerador al arrancar?",
+  "pregunta": "Al dar arranque a un auto moderno con inyección electrónica, ¿qué debe hacer con el acelerador?",
   "alternativas": [
-   "Lo piso a fondo",
-   "Lo dejo sin pisar",
-   "Bombeo varias veces"
+   "Pisar el pedal hasta el fondo",
+   "Dejar el pedal sin presionar",
+   "Presionar y soltar el pedal varias veces"
   ],
   "correcta": 1,
   "explicacion": "El sistema regula el aporte inicial de combustible.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 130,
   "tipo": "unica",
-  "pregunta": "Te cuesta aplicar simultáneamente todas las técnicas de ahorro. ¿Cómo incorporarlas?",
+  "pregunta": "Está aprendiendo a manejar de forma más eficiente. ¿Cómo le conviene incorporar las nuevas técnicas sin descuidar el tránsito?",
   "alternativas": [
-   "Mirando continuamente el indicador de consumo",
-   "Gradualmente hasta hacerlas hábito",
-   "Dejando de vigilar el entorno"
+   "Mirar todo el tiempo el indicador de consumo del tablero",
+   "Practicarlas de a poco hasta acostumbrarse a usarlas",
+   "Concentrarse en las marchas aunque deje de observar el camino"
   ],
   "correcta": 1,
   "explicacion": "La práctica progresiva permite mantener la atención.",
@@ -196,11 +196,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 131,
   "tipo": "unica",
-  "pregunta": "El semáforo cambia a verde y tienes la vía despejada. ¿Cómo retomas la marcha con eficiencia?",
+  "pregunta": "El semáforo cambia a verde y ya puede avanzar. ¿Cómo conviene partir para ahorrar combustible?",
   "alternativas": [
-   "Mantengo el motor al máximo en primera",
-   "Acelero de forma gradual",
-   "Acelero a fondo y freno pronto"
+   "Llevando el motor a altas revoluciones en primera",
+   "Aumentando la velocidad poco a poco",
+   "Pisando a fondo y frenando al poco rato"
   ],
   "correcta": 1,
   "explicacion": "Las aceleraciones intensas demandan más combustible.",
@@ -212,11 +212,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 131,
   "tipo": "unica",
-  "pregunta": "Puedes mantener 70 km/h en cuarta o quinta sin forzar el motor. ¿Qué marcha favorece el rendimiento en plano?",
+  "pregunta": "En un tramo plano puede mantener 70 km/h en cuarta o quinta sin forzar el motor. ¿Qué marcha le conviene usar para ahorrar combustible?",
   "alternativas": [
-   "Quinta",
-   "Segunda",
-   "Cuarta a más revoluciones"
+   "La quinta marcha",
+   "La segunda marcha",
+   "La cuarta marcha"
   ],
   "correcta": 0,
   "explicacion": "La relación más alta adecuada reduce las revoluciones.",
@@ -228,11 +228,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 131,
   "tipo": "unica",
-  "pregunta": "Al seguir muy cerca a otro auto alternas acelerador y freno. ¿Qué ajuste ahorra combustible?",
+  "pregunta": "Por ir muy cerca del auto de adelante, a cada rato tiene que acelerar y frenar. ¿Qué le ayudaría a gastar menos combustible?",
   "alternativas": [
-   "Ampliar el margen para absorber variaciones",
-   "Seguir aún más cerca",
-   "Acelerar cada vez que aparece un hueco"
+   "Dejar más distancia para mantener un ritmo parejo",
+   "Seguir más de cerca al otro auto para imitar sus movimientos",
+   "Acelerar cada vez que se abra un espacio entre los dos autos"
   ],
   "correcta": 0,
   "explicacion": "La separación ayuda a sostener un ritmo regular.",
@@ -244,11 +244,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 132,
   "tipo": "unica",
-  "pregunta": "Ves una luz roja a distancia. ¿Cómo inicias una desaceleración eficiente en un auto de inyección?",
+  "pregunta": "Ve a distancia un semáforo en rojo. En un auto con inyección, ¿cómo puede empezar a bajar la velocidad ahorrando combustible?",
   "alternativas": [
-   "Paso inmediatamente a neutro",
-   "Mantengo acelerado hasta la línea",
-   "Suelto el acelerador manteniendo la marcha"
+   "Pasar la caja a neutro de inmediato",
+   "Seguir acelerando hasta llegar a la línea de detención",
+   "Soltar el acelerador sin sacar el cambio"
   ],
   "correcta": 2,
   "explicacion": "La retención con marcha puesta permite cortar la inyección.",
@@ -260,11 +260,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 132,
   "tipo": "unica",
-  "pregunta": "Necesitas más retención mientras reduces el ritmo de forma planificada. ¿Cómo usas la caja?",
+  "pregunta": "Al acercarse a una detención necesita que el motor le ayude a frenar más. ¿Cómo debe usar la caja de cambios?",
   "alternativas": [
-   "Pongo primera a alta velocidad",
-   "Reduzco marchas progresivamente",
-   "Piso el embrague continuamente"
+   "Pasar directamente a primera aunque vaya rápido",
+   "Ir bajando los cambios de uno en uno",
+   "Mantener el embrague pisado hasta detenerse"
   ],
   "correcta": 1,
   "explicacion": "Bajar de marcha en secuencia ayuda a frenar con el motor.",
@@ -276,11 +276,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 133,
   "tipo": "unica",
-  "pregunta": "Un banderero anticipa cinco minutos de espera segura. ¿Qué opción ahorra combustible en un auto convencional?",
+  "pregunta": "Un banderero le avisa que deberá esperar cinco minutos en un lugar seguro. En un auto convencional, ¿cómo puede ahorrar combustible mientras espera?",
   "alternativas": [
-   "Mantenerlo acelerado",
-   "Dejarlo en ralentí toda la espera",
-   "Apagar el motor durante la espera"
+   "Acelerando el motor de vez en cuando",
+   "Dejando el motor en ralentí los cinco minutos",
+   "Apagando el motor hasta que pueda continuar"
   ],
   "correcta": 2,
   "explicacion": "En detenciones de más de un minuto suele convenir apagarlo.",
@@ -292,11 +292,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 133,
   "tipo": "unica",
-  "pregunta": "Una emergencia exige actuar de inmediato aunque se consuma más. ¿Qué criterio prima?",
+  "pregunta": "Para evitar un siniestro debe hacer una maniobra que implica gastar más combustible. ¿Qué debe tener prioridad?",
   "alternativas": [
-   "Proteger a las personas",
-   "El ahorro instantáneo",
-   "Mantener siempre bajas revoluciones"
+   "La seguridad de las personas",
+   "Mantener bajo el consumo de combustible",
+   "Mantener el motor a pocas revoluciones"
   ],
   "correcta": 0,
   "explicacion": "La eficiencia queda subordinada a la seguridad.",
@@ -308,11 +308,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 134,
   "tipo": "unica",
-  "pregunta": "¿Por qué el cansancio también puede aumentar el gasto?",
+  "pregunta": "¿Por qué manejar cansado también puede aumentar el consumo de combustible?",
   "alternativas": [
-   "Mejora la aerodinámica",
-   "Reduce la masa del vehículo",
-   "Puede retrasar los cambios de marcha"
+   "Disminuye la resistencia del aire al avanzar",
+   "El auto pierde peso a medida que avanza el viaje",
+   "Puede demorarse más de lo necesario en pasar los cambios"
   ],
   "correcta": 2,
   "explicacion": "La falta de atención favorece un manejo irregular.",
@@ -324,11 +324,11 @@ banco.push(...[
   "capitulo": 8,
   "pagina": 134,
   "tipo": "unica",
-  "pregunta": "Quieres adelantar con un margen que exige llevar el motor al extremo. ¿Qué opción concilia ahorro y seguridad?",
+  "pregunta": "Para adelantar ahora tendría que exigirle al motor casi toda su potencia y le quedaría poco margen. ¿Qué le conviene hacer?",
   "alternativas": [
-   "Empezar y decidir a mitad",
-   "Esperar una oportunidad holgada",
-   "Acelerar al máximo antes de mirar"
+   "Empezar a adelantar y decidir a mitad de camino si alcanza",
+   "Esperar hasta tener distancia suficiente para pasar sin apuro",
+   "Acelerar a fondo antes de comprobar cuánto espacio tiene"
   ],
   "correcta": 1,
   "explicacion": "Una distancia suficiente evita exigir potencia en exceso.",

@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 109,
   "tipo": "unica",
-  "pregunta": "En oscuridad y niebla, ¿qué error puedes cometer con las luces que vienen de frente?",
+  "pregunta": "Conduce de noche y hay niebla. Al mirar los vehículos que vienen de frente, ¿qué error podría cometer al calcular la distancia?",
   "alternativas": [
-   "Creer que están más lejos",
-   "Creer que siempre son luces de posición",
-   "Identificar perfectamente su distancia"
+   "Pensar que vienen más lejos de lo que están",
+   "Pensar que vienen más cerca de lo que están",
+   "Calcular la distancia con la misma precisión que de día"
   ],
   "correcta": 0,
   "explicacion": "Los contornos difusos alteran la percepción de profundidad.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 109,
   "tipo": "unica",
-  "pregunta": "Dos obstáculos están igual de lejos de noche. ¿Qué característica ayuda a descubrir antes uno de ellos?",
+  "pregunta": "De noche hay dos obstáculos a la misma distancia. Si ambos son del mismo tamaño, ¿cuál verá con mayor facilidad?",
   "alternativas": [
-   "Menor temperatura superficial",
-   "Mayor capacidad de reflejar luz",
-   "Mayor masa con igual tamaño"
+   "El que tenga la superficie más fría",
+   "El que refleje más luz de sus focos",
+   "El que pese más, aunque refleje menos luz"
   ],
   "correcta": 1,
   "explicacion": "Importa cuánta luz vuelve hacia quien conduce.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 110,
   "tipo": "unica",
-  "pregunta": "De noche en ciudad, ¿qué iluminación utilizas normalmente para circular?",
+  "pregunta": "¿Qué luces debe usar normalmente para circular de noche por las calles de la ciudad?",
   "alternativas": [
-   "Solo luces de estacionamiento",
-   "Luces altas permanentes",
-   "Luces bajas"
+   "Solo las luces de estacionamiento",
+   "Las luces altas durante todo el recorrido",
+   "Las luces bajas"
   ],
   "correcta": 2,
   "explicacion": "En vías urbanas corresponde usar luces bajas.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 110,
   "tipo": "unica",
-  "pregunta": "Sales a una ruta interurbana con sol y excelente visibilidad. ¿Puedes viajar sin luces?",
+  "pregunta": "Es mediodía y el cielo está despejado. ¿Puede circular con las luces apagadas por una vía interurbana?",
   "alternativas": [
-   "Sí, si la calzada es doble",
-   "Sí, hasta el atardecer",
-   "No, deben ir encendidas"
+   "Sí, si la vía tiene dos pistas por sentido",
+   "Sí, mientras haya suficiente luz natural",
+   "No, también debe llevar luces encendidas de día"
   ],
   "correcta": 2,
   "explicacion": "La exigencia interurbana también rige de día.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 110,
   "tipo": "unica",
-  "pregunta": "Con buena visibilidad, ¿qué intervalo nocturno obligatorio señala el libro por horario?",
+  "pregunta": "Si hay buena visibilidad, ¿desde cuándo y hasta cuándo es obligatorio circular con luces por el horario nocturno?",
   "alternativas": [
-   "Desde media hora después de la puesta hasta media hora antes de la salida del sol",
-   "Desde una hora después de la puesta hasta media hora antes del amanecer",
-   "Desde media hora antes de la puesta hasta una hora después del amanecer"
+   "Desde 30 minutos después de ponerse el sol hasta 30 minutos antes de que salga",
+   "Desde una hora después de ponerse el sol hasta 30 minutos antes de que salga",
+   "Desde 30 minutos antes de ponerse el sol hasta una hora después de que salga"
   ],
   "correcta": 0,
   "explicacion": "La mala visibilidad exige encenderlas incluso fuera del intervalo.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 111,
   "tipo": "unica",
-  "pregunta": "En camino rural oscuro se aproxima una bicicleta de frente. ¿Qué haces con las altas?",
+  "pregunta": "Usa las luces altas en un camino rural de noche y ve a un ciclista que viene de frente. ¿Qué debe hacer?",
   "alternativas": [
-   "Las mantengo por tratarse de un ciclo",
-   "Destello repetidamente",
-   "Cambio a bajas a tiempo"
+   "Mantener las luces altas porque se trata de una bicicleta",
+   "Hacer varios cambios de luces a medida que se acerca",
+   "Pasar a luces bajas con tiempo para no encandilarlo"
   ],
   "correcta": 2,
   "explicacion": "También debes evitar encandilar a ciclistas.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 111,
   "tipo": "unica",
-  "pregunta": "Alcanzas a un camión por detrás de noche. ¿Por qué anticipar el cambio a luces bajas?",
+  "pregunta": "De noche se está acercando por detrás a un camión. ¿Por qué conviene pasar a luces bajas con más anticipación?",
   "alternativas": [
-   "Las luces altas dañan la carga",
-   "Sus grandes espejos pueden deslumbrar al conductor",
-   "El camión no tiene luces de freno"
+   "Las luces altas pueden ocultar las señales de tránsito que hay delante",
+   "Los espejos grandes del camión pueden reflejar la luz hacia el conductor",
+   "La altura del camión impide que funcionen sus luces de freno"
   ],
   "correcta": 1,
   "explicacion": "La luz reflejada puede encandilarlo.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 111,
   "tipo": "unica",
-  "pregunta": "Adelantas por la noche en una vía rural sin tráfico de frente. ¿Cuándo puedes recuperar las altas?",
+  "pregunta": "De noche adelanta a otro auto en un camino rural despejado. ¿Cuándo puede volver a encender las luces altas?",
   "alternativas": [
-   "Al encender el intermitente",
-   "Antes de salir de detrás de él",
-   "Cuando ya no deslumbren al que va delante"
+   "Apenas encienda el señalizador para empezar a adelantar",
+   "Justo antes de salir de la pista detrás del otro auto",
+   "En cuanto esté seguro de que no encandilará al otro conductor"
   ],
   "correcta": 2,
   "explicacion": "Recupera alcance sin cegar por los espejos.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 112,
   "tipo": "unica",
-  "pregunta": "Te adelantan de noche mientras usas luces altas. ¿Cuándo las bajas?",
+  "pregunta": "Va con luces altas por un camino oscuro y otro vehículo empieza a adelantarlo. ¿Cuándo debe pasar a luces bajas?",
   "alternativas": [
-   "Solo cuando desaparezca a lo lejos",
-   "Al terminar el viaje",
-   "Cuando el otro aparece oblicuamente a mi izquierda"
+   "Cuando el otro vehículo ya esté fuera del alcance de sus luces",
+   "En cuanto vea que el otro vehículo se acerca por detrás",
+   "Cuando el otro vehículo empiece a quedar por delante a su izquierda"
   ],
   "correcta": 2,
   "explicacion": "Evita encandilarlo mientras pasa a iluminar la vía.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 112,
   "tipo": "unica",
-  "pregunta": "Ves luces amarillas en los extremos altos del frente de un vehículo grande. ¿Qué indican?",
+  "pregunta": "¿Qué indican las luces amarillas que ve en los extremos superiores de la parte delantera de un camión?",
   "alternativas": [
-   "Ancho y altura máximos",
-   "Que va a retroceder",
-   "Que transporta combustible"
+   "El ancho y la altura máximos del camión",
+   "Que el camión está por retroceder",
+   "Que el camión lleva una carga inflamable"
   ],
   "correcta": 0,
   "explicacion": "Delimitan el volumen del vehículo.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 112,
   "tipo": "unica",
-  "pregunta": "¿Qué luz trasera fija esperas distinguir en una bicicleta de noche?",
+  "pregunta": "¿De qué color debe ser la luz fija que se ve por detrás de una bicicleta de noche?",
   "alternativas": [
-   "Roja",
-   "Blanca",
-   "Azul"
+   "De color rojo",
+   "De color blanco",
+   "De color azul"
   ],
   "correcta": 0,
   "explicacion": "El rojo permite identificar su parte posterior.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 113,
   "tipo": "unica",
-  "pregunta": "Ves franjas que devuelven la luz a los lados de un camión. ¿Qué función cumplen?",
+  "pregunta": "Los costados de un camión tienen huinchas retrorreflectantes. ¿Para qué sirven?",
   "alternativas": [
-   "Señalar un giro automático",
-   "Ayudar a reconocerlo en la oscuridad",
-   "Reemplazar los frenos"
+   "Para que se sepa hacia dónde va a doblar el camión",
+   "Para que sea más fácil distinguir el camión de noche",
+   "Para indicar que el vehículo está frenando"
   ],
   "correcta": 1,
   "explicacion": "Las bandas retrorreflectantes destacan su presencia.",
@@ -196,11 +196,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 113,
   "tipo": "unica",
-  "pregunta": "Con el auto muy cargado, ¿qué debes prever al incorporarte a una ruta?",
+  "pregunta": "Con el auto muy cargado quiere entrar a una carretera. ¿Qué cambio debe tener en cuenta al calcular el espacio que necesita?",
   "alternativas": [
-   "Menor inclinación en curvas",
-   "Menos distancia para parar",
-   "Aceleración más lenta"
+   "El auto se inclinará menos de lo habitual al tomar una curva",
+   "Necesitará menos metros para detenerse si tiene que frenar",
+   "Le tomará más tiempo alcanzar la velocidad del tránsito"
   ],
   "correcta": 2,
   "explicacion": "La carga modifica el comportamiento y exige más espacio.",
@@ -212,11 +212,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 113,
   "tipo": "unica",
-  "pregunta": "Cargas demasiado peso atrás y notas el volante liviano. ¿Qué otra alteración puede aparecer?",
+  "pregunta": "Después de poner mucho peso en el maletero, siente el volante más liviano. ¿Qué otro cambio puede notar al encender las luces?",
   "alternativas": [
-   "Aumento de carga sobre el eje delantero",
-   "Descenso del haz hacia la calzada",
-   "Desajuste del haz de los faros"
+   "El peso sobre las ruedas delanteras puede aumentar",
+   "El haz de los focos puede quedar apuntando más abajo",
+   "Los focos delanteros pueden quedar apuntando más arriba"
   ],
   "correcta": 2,
   "explicacion": "El peso trasero cambia la inclinación del vehículo.",
@@ -228,11 +228,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 113,
   "tipo": "unica",
-  "pregunta": "Concentras la carga pesada en la parte delantera. ¿Qué tendencia describe el libro?",
+  "pregunta": "Si lleva una carga pesada concentrada en la parte delantera del auto, ¿cómo podría responder el vehículo al tomar una curva?",
   "alternativas": [
-   "Girar menos de lo esperado",
-   "Girar siempre en exceso",
-   "No cambiar su trayectoria en curvas"
+   "Podría girar menos de lo que usted espera",
+   "Podría cerrar más la curva de lo que usted espera",
+   "Giraría igual sin importar dónde se distribuya la carga"
   ],
   "correcta": 0,
   "explicacion": "La distribución de peso influye en la respuesta del giro.",
@@ -244,11 +244,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 114,
   "tipo": "unica",
-  "pregunta": "Apilas maletas hasta tapar las esquinas traseras. ¿Qué debes cambiar?",
+  "pregunta": "Las maletas le tapan la vista hacia las esquinas traseras del auto. ¿Qué debe hacer antes de salir?",
   "alternativas": [
-   "Tapar también el espejo central",
-   "Redistribuirlas para conservar la visión",
-   "Confiar solo en la bocina"
+   "Dejarlas así y usar únicamente el espejo interior",
+   "Acomodarlas de manera que pueda ver bien hacia atrás",
+   "Apilarlas más alto y confiar en los sensores de retroceso"
   ],
   "correcta": 1,
   "explicacion": "La carga debe respetar el campo visual.",
@@ -260,11 +260,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 114,
   "tipo": "unica",
-  "pregunta": "Pones equipaje sobre el techo. ¿Qué límite estructural verificas?",
+  "pregunta": "Va a cargar equipaje en la parrilla del techo. ¿Qué debe revisar antes de hacerlo?",
   "alternativas": [
-   "Resistencia del techo y sus fijaciones",
-   "Altura del respaldo",
-   "Capacidad del estanque"
+   "Cuánto peso soporta el techo y cómo está sujeta la parrilla",
+   "Qué altura tienen los respaldos de los asientos traseros",
+   "Cuánto combustible queda en el estanque para el viaje"
   ],
   "correcta": 0,
   "explicacion": "El exceso de carga compromete soportes y estabilidad.",
@@ -276,11 +276,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 114,
   "tipo": "unica",
-  "pregunta": "Tu auto tiene tara de 1.200 kg y el remolque pesa 1.300 kg. El conjunto no excede 3.500 kg. ¿Basta tu clase B?",
+  "pregunta": "La tara de su auto es de 1.200 kg y el remolque pesa 1.300 kg. Entre ambos no superan los 3.500 kg. ¿Puede llevar ese remolque con licencia Clase B?",
   "alternativas": [
-   "Sí, si viaja un solo ocupante",
-   "No, el remolque excede la tara del auto",
-   "Sí, solo importa el peso combinado"
+   "Sí, si solo viaja el conductor en el automóvil",
+   "No, porque el remolque pesa más que la tara del auto",
+   "Sí, porque en conjunto pesan menos de 3.500 kg"
   ],
   "correcta": 1,
   "explicacion": "Deben cumplirse ambos límites.",
@@ -292,11 +292,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 114,
   "tipo": "unica",
-  "pregunta": "La tara permite arrastrar el remolque, pero el peso combinado llega a 3.650 kg. ¿Qué concluyes para clase B?",
+  "pregunta": "El remolque pesa menos que la tara del auto, pero el conjunto pesa 3.650 kg. ¿Puede conducirlo con licencia Clase B?",
   "alternativas": [
-   "Está dentro de una tolerancia de 200 kg",
-   "Se permite si tiene frenos",
-   "Supera el máximo permitido"
+   "Sí, porque el remolque pesa menos que la tara",
+   "Sí, siempre que el remolque tenga frenos propios",
+   "No, porque el conjunto supera los 3.500 kg"
   ],
   "correcta": 2,
   "explicacion": "El conjunto no debe exceder 3.500 kg.",
@@ -308,11 +308,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 114,
   "tipo": "unica",
-  "pregunta": "Un remolque ancho limita la visión hacia atrás. ¿Qué solución prevé el libro?",
+  "pregunta": "Engancha un remolque más ancho que su auto y ya no ve bien hacia atrás. ¿Cómo puede recuperar la visibilidad?",
   "alternativas": [
-   "Retirar los espejos laterales",
-   "Mirar solo por la luneta",
-   "Extender o agregar espejos exteriores"
+   "Retirando los espejos laterales mientras lleva el remolque",
+   "Usando solamente el espejo interior para mirar por la luneta",
+   "Instalando espejos adicionales o prolongando los laterales"
   ],
   "correcta": 2,
   "explicacion": "Retira los accesorios al desenganchar.",
@@ -324,11 +324,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 115,
   "tipo": "unica",
-  "pregunta": "Un remolque tiene capacidad de carga de 800 kg. ¿Qué exige el libro respecto de los frenos?",
+  "pregunta": "Un remolque tiene capacidad para cargar 800 kilos. ¿Qué debe tener para poder circular?",
   "alternativas": [
-   "Debe tener frenos propios",
-   "Basta el freno del automóvil",
-   "Solo necesita reflectantes"
+   "Un sistema de frenos propio",
+   "Únicamente los frenos del auto que lo arrastra",
+   "Solo luces traseras y reflectantes"
   ],
   "correcta": 0,
   "explicacion": "La exigencia se aplica sobre 750 kg de capacidad.",
@@ -340,11 +340,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 115,
   "tipo": "unica",
-  "pregunta": "En un remolque con frenos, ¿qué debe ocurrir si se rompe el dispositivo de arrastre?",
+  "pregunta": "Si se rompe el enganche de un remolque equipado con frenos, ¿qué debe ocurrir automáticamente?",
   "alternativas": [
-   "Mantenerse liberadas las ruedas",
-   "Activarse el freno de emergencia",
-   "Desactivarse todos los frenos"
+   "Debe desconectarse el sistema de frenos del automóvil",
+   "Debe entrar en acción el freno de emergencia del remolque",
+   "Deben soltarse los frenos del remolque para que siga rodando"
   ],
   "correcta": 1,
   "explicacion": "La protección debe actuar automáticamente al separarse.",
@@ -356,11 +356,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 115,
   "tipo": "unica",
-  "pregunta": "El remolque comienza a oscilar de lado a lado. ¿Qué haces con el acelerador?",
+  "pregunta": "El remolque empieza a zigzaguear mientras conduce. ¿Qué debe hacer con el pedal del acelerador?",
   "alternativas": [
-   "Acelero a fondo",
-   "Doy acelerones cortos",
-   "Lo suelto gradualmente"
+   "Pisarlo a fondo para que se enderece el remolque",
+   "Pisarlo y soltarlo varias veces seguidas",
+   "Soltarlo de a poco hasta recuperar la estabilidad"
   ],
   "correcta": 2,
   "explicacion": "Reduce suavemente hasta recuperar estabilidad.",
@@ -372,11 +372,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 115,
   "tipo": "unica",
-  "pregunta": "Antes de salir con remolque, ¿cómo deben quedar sus patas y rueda de apoyo?",
+  "pregunta": "Antes de partir con un remolque, ¿cómo deben quedar las patas y la rueda de apoyo?",
   "alternativas": [
-   "Libres para girar en ruta",
-   "Apoyadas en el suelo",
-   "Recogidas y aseguradas"
+   "Sueltas para que se muevan al circular",
+   "En contacto con el pavimento",
+   "Levantadas y bien sujetas"
   ],
   "correcta": 2,
   "explicacion": "Esas piezas deben quedar sujetas para el viaje.",
@@ -388,11 +388,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 116,
   "tipo": "unica",
-  "pregunta": "Antes de entrar a la autopista revisas el combustible. ¿Qué autonomía mínima planificas?",
+  "pregunta": "Antes de entrar a una autopista, ¿hasta dónde debería alcanzarle por lo menos el combustible que tiene en el estanque?",
   "alternativas": [
-   "Solo llegar a la primera curva",
-   "Solo superar el peaje",
-   "Llegar al menos a la próxima estación"
+   "Hasta la primera curva de la autopista",
+   "Hasta la caseta de peaje más cercana",
+   "Hasta la siguiente estación de servicio"
   ],
   "correcta": 2,
   "explicacion": "Las opciones para detenerse son limitadas.",
@@ -404,11 +404,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 116,
   "tipo": "unica",
-  "pregunta": "Estás en la pista de aceleración. ¿Cómo te incorporas?",
+  "pregunta": "Usted está en la pista de aceleración para ingresar a una autopista. ¿Cómo debe incorporarse al tránsito?",
   "alternativas": [
-   "Entro de inmediato porque tengo preferencia",
-   "Cruzo directo hasta la pista izquierda",
-   "Adapto la velocidad y busco un espacio seguro"
+   "Entrar de inmediato porque tiene preferencia por la pista de aceleración",
+   "Pasar directamente a la pista izquierda para dejar libre la derecha",
+   "Ajustar su velocidad al flujo y entrar cuando haya un espacio seguro"
   ],
   "correcta": 2,
   "explicacion": "Tiene prioridad quien ya está en la autopista.",
@@ -420,11 +420,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 116,
   "tipo": "unica",
-  "pregunta": "Acabas de incorporarte a una autopista. ¿Por qué permanecer al principio en la derecha?",
+  "pregunta": "Una vez que entra a la autopista, ¿por qué conviene seguir un rato por la pista derecha?",
   "alternativas": [
-   "Para frenar y revisar la ruta",
-   "Para conducir por la berma",
-   "Para adaptarme al ritmo antes de sobrepasar"
+   "Para poder detenerse en la pista y revisar el recorrido",
+   "Para poder avanzar por la berma si hay mucha congestión",
+   "Para acostumbrarse a la velocidad de los demás antes de sobrepasar"
   ],
   "correcta": 2,
   "explicacion": "Conviene familiarizarse con el flujo rápido.",
@@ -436,11 +436,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 116,
   "tipo": "unica",
-  "pregunta": "Ves a alguien intentando entrar en tu autopista. ¿Qué ajuste facilita su incorporación si es seguro?",
+  "pregunta": "Mientras circula por la autopista ve a un auto que quiere entrar desde la pista de aceleración. Si puede hacerlo sin riesgo, ¿cómo le facilita la entrada?",
   "alternativas": [
-   "Aliviar el acelerador y dejar espacio",
-   "Detenerme de golpe",
-   "Cerrar el espacio acelerando"
+   "Soltando un poco el acelerador para dejarle espacio",
+   "Frenando de golpe para que el otro conductor entre primero",
+   "Acelerando para quedar más cerca del vehículo de adelante"
   ],
   "correcta": 0,
   "explicacion": "Una pequeña variación puede abrir una brecha.",
@@ -452,11 +452,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 117,
   "tipo": "unica",
-  "pregunta": "Un amigo te pide recogerlo en el acceso a una autopista. ¿Qué decides?",
+  "pregunta": "Un amigo le pide que lo pase a buscar en el acceso de una autopista. ¿Dónde debería acordar recogerlo?",
   "alternativas": [
-   "Recogerlo en la pista de aceleración",
-   "Parar en la berma del acceso",
-   "Acordar un punto permitido fuera de ella"
+   "En la pista de aceleración si puede subir rápidamente",
+   "En la berma del acceso si su amigo ya está esperando",
+   "En un lugar permitido fuera de la autopista y de sus accesos"
   ],
   "correcta": 2,
   "explicacion": "La prohibición también abarca los accesos.",
@@ -468,11 +468,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 117,
   "tipo": "unica",
-  "pregunta": "Notas una falla menor en autopista y aún puedes avanzar con seguridad. ¿Dónde buscas ayuda?",
+  "pregunta": "Su auto presenta una falla en la autopista, pero puede seguir hasta la próxima salida sin correr peligro. ¿Qué debe hacer?",
   "alternativas": [
-   "En un área de servicio por la próxima salida",
-   "Junto al separador central",
-   "En la pista izquierda"
+   "Salir en cuanto pueda o dirigirse a un área de servicio",
+   "Parar junto al separador central para solicitar ayuda",
+   "Detenerse en la pista izquierda para revisar la falla"
   ],
   "correcta": 0,
   "explicacion": "Sal de la autopista si puedes hacerlo sin peligro.",
@@ -484,11 +484,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 117,
   "tipo": "unica",
-  "pregunta": "Tras muchos kilómetros parece que vas lento pese al ritmo del tráfico. ¿Qué referencia consultas?",
+  "pregunta": "Lleva un buen rato en la autopista y siente que va más lento de lo habitual. ¿Cómo puede saber a qué velocidad va realmente?",
   "alternativas": [
-   "El sonido del viento solamente",
-   "La sensación de los pasajeros",
-   "El velocímetro"
+   "Guiándose por el ruido que hace el viento",
+   "Comparando su velocidad con la del auto que lo pasa",
+   "Mirando lo que marca el velocímetro"
   ],
   "correcta": 2,
   "explicacion": "La adaptación puede falsear la impresión de velocidad.",
@@ -500,11 +500,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 118,
   "tipo": "unica",
-  "pregunta": "Quedas inmovilizado en una pista de autopista sin poder alcanzar la berma. ¿Qué evitas?",
+  "pregunta": "Su auto queda detenido en una pista de la autopista y no puede llegar a la berma. ¿Cuál de estas acciones debe evitar?",
   "alternativas": [
-   "Activar las luces de emergencia",
-   "Mantenerme sujeto si no puedo salir a salvo",
-   "Caminar por la calzada para poner un triángulo"
+   "Encender las luces intermitentes de emergencia",
+   "Seguir con el cinturón puesto si no es seguro bajar",
+   "Salir a poner un triángulo sobre la calzada"
   ],
   "correcta": 2,
   "explicacion": "En esa situación no debes exponerte ni intentar reparaciones en la pista.",
@@ -516,11 +516,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 118,
   "tipo": "unica",
-  "pregunta": "¿Cómo distingues el comienzo de una pista de desaceleración en autopista?",
+  "pregunta": "Al salir de la autopista, ¿cómo reconoce la pista de desaceleración en el pavimento?",
   "alternativas": [
-   "Por líneas discontinuas más anchas",
-   "Por marcas de paso cebra",
-   "Por una línea central amarilla"
+   "Por líneas segmentadas más anchas de lo habitual",
+   "Por franjas blancas como las de un paso de peatones",
+   "Por una línea amarilla continua en el eje de la vía"
   ],
   "correcta": 0,
   "explicacion": "El patrón resalta la separación de la salida.",
@@ -532,11 +532,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 118,
   "tipo": "unica",
-  "pregunta": "Al tomar una salida de autopista, ¿por qué reducir con anticipación?",
+  "pregunta": "¿Por qué debe empezar a bajar la velocidad a tiempo al tomar una salida de la autopista?",
   "alternativas": [
-   "Siempre acaba en un peaje",
-   "Puede haber curvas muy cerradas",
-   "Se acaba la obligación de señalizar"
+   "Porque todas las salidas terminan en un peaje",
+   "Porque puede encontrarse con una curva muy cerrada",
+   "Porque ya no tendrá que anunciar sus cambios de pista"
   ],
   "correcta": 1,
   "explicacion": "La salida puede exigir un ritmo muy inferior.",
@@ -548,11 +548,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 119,
   "tipo": "unica",
-  "pregunta": "¿Por qué enciendes las luces antes de entrar a un túnel iluminado?",
+  "pregunta": "Si aún no ha encendido las luces, ¿por qué conviene hacerlo antes de llegar a la entrada del túnel?",
   "alternativas": [
-   "Para evitar que parezca una frenada al entrar",
-   "Para anunciar que pienso cambiarme de pista",
-   "Para obtener prioridad en la entrada al túnel"
+   "Para que el conductor de atrás no crea que usted está frenando al entrar",
+   "Para avisar al conductor de atrás que usted se cambiará de pista",
+   "Para que los demás vehículos le den preferencia al entrar al túnel"
   ],
   "correcta": 0,
   "explicacion": "El cambio de luz trasera puede inducir a error.",
@@ -564,11 +564,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 119,
   "tipo": "unica",
-  "pregunta": "Conduces con lentes de sol hacia un túnel. ¿Qué ajuste visual haces?",
+  "pregunta": "Está usando lentes de sol y se acerca a un túnel. ¿Cuándo debería quitárselos?",
   "alternativas": [
-   "Espero a estar en el tramo oscuro",
-   "Compenso con luces altas",
-   "Me los quito antes de entrar"
+   "Cuando llegue a la parte más oscura",
+   "Al salir del túnel si llevaba las luces altas",
+   "Antes de ingresar al túnel"
   ],
   "correcta": 2,
   "explicacion": "Facilita la adaptación a la menor luminosidad.",
@@ -580,11 +580,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 119,
   "tipo": "unica",
-  "pregunta": "Aparece un taco dentro del túnel. ¿Cómo avisas de inmediato?",
+  "pregunta": "Al entrar a un túnel encuentra un taco. ¿Qué debe hacer para advertir a los que vienen detrás y evitar un choque?",
   "alternativas": [
-   "Enciendo luces de emergencia y dejo distancia",
-   "Me acerco al auto de adelante",
-   "Toco la bocina de forma continua"
+   "Encender las luces de emergencia y dejar espacio con el auto de adelante",
+   "Acercarse al auto de adelante y encender las luces altas",
+   "Tocar la bocina varias veces y avanzar junto al vehículo de adelante"
   ],
   "correcta": 0,
   "explicacion": "La alerta reduce el riesgo de alcance.",
@@ -596,11 +596,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 119,
   "tipo": "unica",
-  "pregunta": "Necesitas pedir asistencia en un túnel. ¿Qué medio recomienda el libro para identificar tu ubicación?",
+  "pregunta": "Necesita pedir ayuda dentro de un túnel. ¿Qué medio le conviene usar para que el personal sepa desde dónde está llamando?",
   "alternativas": [
-   "Teléfono SOS del túnel",
-   "Un mensaje en redes",
-   "Llamar a un amigo desde el auto"
+   "El teléfono SOS instalado en el túnel",
+   "Una publicación en una red social",
+   "Una llamada desde su celular a un conocido"
   ],
   "correcta": 0,
   "explicacion": "El punto fijo permite localizar la emergencia.",
@@ -612,11 +612,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 119,
   "tipo": "unica",
-  "pregunta": "Hay incendio en tu auto dentro de un túnel y no puedes salir conduciendo. ¿Qué priorizas?",
+  "pregunta": "Hay fuego en su auto dentro de un túnel y no alcanza a salir conduciendo. ¿Qué debe hacer?",
   "alternativas": [
-   "Arrimarme a la derecha, apagar y evacuar",
-   "Permanecer dentro con el motor encendido",
-   "Retroceder entre los demás"
+   "Orillarse a la derecha, apagar el motor y salir del auto de inmediato",
+   "Esperar dentro del auto con el motor encendido hasta que llegue ayuda",
+   "Retroceder entre los otros vehículos para volver a la entrada"
   ],
   "correcta": 0,
   "explicacion": "Un incendio exige abandonar el vehículo de inmediato.",
@@ -628,11 +628,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 120,
   "tipo": "unica",
-  "pregunta": "Empiezan a caer las primeras gotas después de días secos. ¿Por qué extremas el cuidado?",
+  "pregunta": "Empieza a llover después de varios días secos. ¿Por qué puede estar especialmente resbaladiza la calzada al principio?",
   "alternativas": [
-   "El pavimento queda limpio al instante",
-   "El agua se mezcla con polvo y aceite",
-   "La lluvia aumenta el agarre inicial"
+   "La primera lluvia limpia de inmediato todos los restos de aceite",
+   "Las primeras gotas se mezclan con el polvo y el aceite del pavimento",
+   "Los neumáticos se adhieren mejor cuando apenas empieza a llover"
   ],
   "correcta": 1,
   "explicacion": "La mezcla inicial vuelve resbaladizo el asfalto.",
@@ -644,11 +644,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 121,
   "tipo": "unica",
-  "pregunta": "Si en seco ideal frenas en 12 m, ¿qué margen mínimo de frenado estima el libro con lluvia a igual velocidad?",
+  "pregunta": "Con pavimento seco y en buenas condiciones necesita 12 metros para frenar. Según el libro, ¿qué distancia de frenado debería considerar con lluvia a igual velocidad?",
   "alternativas": [
-   "Al menos 24 m",
-   "Los mismos 12 m",
-   "Solo 15 m"
+   "Por lo menos 24 metros",
+   "Los mismos 12 metros",
+   "Aproximadamente 15 metros"
   ],
   "correcta": 0,
   "explicacion": "La pérdida de adherencia puede duplicar o superar la distancia.",
@@ -660,11 +660,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 121,
   "tipo": "unica",
-  "pregunta": "Sientes que el auto flota sobre una película de agua. ¿Qué evitas?",
+  "pregunta": "Al circular bajo lluvia intensa siente que los neumáticos flotan sobre el agua. ¿Qué debe evitar si se produce aquaplaning?",
   "alternativas": [
-   "Frenar o acelerar innecesariamente",
-   "Llevar neumáticos en buen estado",
-   "Disminuir antes de llegar al agua"
+   "Pisar el freno o el acelerador sin necesidad",
+   "Mantener los neumáticos con el dibujo en buen estado",
+   "Disminuir la velocidad antes de llegar al agua"
   ],
   "correcta": 0,
   "explicacion": "El agua separa el neumático de la calzada.",
@@ -676,11 +676,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 121,
   "tipo": "unica",
-  "pregunta": "Solo las ruedas de un lado pasarán por un charco inevitable. ¿Qué haces antes?",
+  "pregunta": "No puede evitar un charco y solo las ruedas de un lado pasarán por el agua. ¿Qué conviene hacer antes de entrar?",
   "alternativas": [
-   "Giro bruscamente al tocarlo",
-   "Reduzco aún más la velocidad",
-   "Acelero al entrar"
+   "Girar bruscamente cuando las ruedas toquen el agua",
+   "Disminuir la velocidad aún más",
+   "Aumentar la velocidad justo al entrar"
   ],
   "correcta": 1,
   "explicacion": "La resistencia desigual puede desestabilizar el vehículo.",
@@ -692,11 +692,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 122,
   "tipo": "unica",
-  "pregunta": "Si no existe alternativa y un tramo con agua es transitable con seguridad, ¿cómo lo recorres?",
+  "pregunta": "Si debe atravesar un tramo anegado y ya comprobó que puede hacerlo sin peligro, ¿cómo debe avanzar en un auto mecánico?",
   "alternativas": [
-   "Despacio en primera y a ritmo constante",
-   "Acelerando y frenando por intervalos",
-   "En neutro y por inercia"
+   "En primera, despacio y a velocidad constante",
+   "Alternando aceleraciones y frenadas cortas",
+   "En neutro, aprovechando el impulso que trae"
   ],
   "correcta": 0,
   "explicacion": "Evita cambios bruscos y verifica los frenos al salir.",
@@ -708,11 +708,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 123,
   "tipo": "unica",
-  "pregunta": "Tu auto es de tracción delantera. ¿En qué ruedas instalas como mínimo las cadenas para nieve?",
+  "pregunta": "Va a usar cadenas en la nieve con un auto de tracción delantera. ¿En qué ruedas debe colocarlas como mínimo?",
   "alternativas": [
-   "En las dos del lado derecho",
-   "En las delanteras",
-   "Solo en las traseras"
+   "En las dos ruedas del costado derecho",
+   "En las dos ruedas delanteras",
+   "Solamente en las dos ruedas traseras"
   ],
   "correcta": 1,
   "explicacion": "Deben cubrir al menos las ruedas motrices.",
@@ -724,11 +724,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 123,
   "tipo": "unica",
-  "pregunta": "Subes una pendiente nevada. ¿Qué estrategia reduce el riesgo de derrape?",
+  "pregunta": "Al subir una cuesta cubierta de nieve, ¿cómo reduce el riesgo de que patinen las ruedas motrices?",
   "alternativas": [
-   "Acelerar fuerte al perder velocidad",
-   "Ritmo lento y sostenido",
-   "Detenerme a mitad para tomar impulso"
+   "Acelerando con fuerza apenas el auto pierda velocidad",
+   "Avanzando despacio y sin cambios bruscos de velocidad",
+   "Parando a mitad de la subida para volver a tomar impulso"
   ],
   "correcta": 1,
   "explicacion": "Recuperar impulso sobre nieve dificulta la tracción.",
@@ -740,11 +740,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 123,
   "tipo": "unica",
-  "pregunta": "A temperatura bajo cero, ¿qué problema evitas al usar lavaparabrisas con anticongelante?",
+  "pregunta": "¿Qué evita al agregar anticongelante al líquido lavaparabrisas cuando la temperatura está bajo cero?",
   "alternativas": [
-   "Formar hielo sobre el vidrio",
-   "Que se empañe el espejo interior",
-   "Que se descargue la batería"
+   "Que el agua se congele sobre el parabrisas",
+   "Que se empañe el espejo retrovisor interior",
+   "Que se descargue la batería al usar el limpiaparabrisas"
   ],
   "correcta": 0,
   "explicacion": "El agua sola puede helarse al salir.",
@@ -756,11 +756,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 124,
   "tipo": "unica",
-  "pregunta": "Nieva intensamente de noche. ¿Por qué evitar luces altas?",
+  "pregunta": "Está nevando de noche. ¿Por qué las luces altas pueden hacer que vea peor el camino?",
   "alternativas": [
-   "Usan menos potencia que las bajas",
-   "Los copos devuelven luz y encandilan",
-   "El haz queda por debajo de la nieve"
+   "El haz de las luces altas pasa por debajo de los copos",
+   "La nieve refleja la luz hacia usted y puede encandilarlo",
+   "Las luces altas tienen menos potencia que las bajas"
   ],
   "correcta": 1,
   "explicacion": "El reflejo reduce la visibilidad útil.",
@@ -772,11 +772,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 124,
   "tipo": "unica",
-  "pregunta": "Sobre hielo, ¿hasta qué factor puede aumentar el espacio de frenado según el libro?",
+  "pregunta": "En comparación con un pavimento seco, ¿hasta cuánto puede aumentar la distancia de frenado si hay hielo en la calzada?",
   "alternativas": [
-   "Como máximo un 10 %",
-   "Diez veces",
-   "Solo dos veces"
+   "Puede aumentar como máximo un diez por ciento",
+   "Puede llegar a ser diez veces la normal",
+   "Puede llegar como máximo al doble de la normal"
   ],
   "correcta": 1,
   "explicacion": "La adherencia puede caer de manera extrema.",
@@ -788,11 +788,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 125,
   "tipo": "unica",
-  "pregunta": "Tienes neblineros delanteros y entras en niebla. ¿Con qué luces los combinas?",
+  "pregunta": "Si su auto tiene neblineros delanteros y entra a un sector con niebla, ¿qué otras luces debe llevar encendidas junto con ellos?",
   "alternativas": [
-   "Altas",
-   "Bajas",
-   "Solo estacionamiento"
+   "Las luces altas",
+   "Las luces bajas",
+   "Solo las luces de estacionamiento"
   ],
   "correcta": 1,
   "explicacion": "Las bajas reducen el reflejo de gotas suspendidas.",
@@ -804,11 +804,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 125,
   "tipo": "unica",
-  "pregunta": "La niebla espesa se disipa. ¿Qué haces con los neblineros traseros?",
+  "pregunta": "Usó los neblineros traseros porque había niebla espesa. ¿Qué hace cuando la niebla se despeja?",
   "alternativas": [
-   "Los mantengo hasta llegar",
-   "Los apago",
-   "Los dejo para indicar un giro"
+   "Los deja encendidos hasta terminar el viaje",
+   "Apaga los neblineros traseros",
+   "Los usa para avisar que va a cambiar de pista"
   ],
   "correcta": 1,
   "explicacion": "Pueden deslumbrar a quien viene detrás.",
@@ -820,11 +820,11 @@ banco.push(...[
   "capitulo": 7,
   "pagina": 125,
   "tipo": "unica",
-  "pregunta": "Una ráfaga lateral te desvía. ¿Cómo corriges?",
+  "pregunta": "Una ráfaga de viento lateral desvía su auto. ¿Cómo recupera la trayectoria?",
   "alternativas": [
-   "Suelto el volante",
-   "Reduzco y sujeto firme el volante corrigiendo contra el viento",
-   "Acelero en el sentido del desvío"
+   "Afloja las manos para que el volante vuelva solo al centro",
+   "Reduce la velocidad, sujeta firme el volante y corrige contra el viento",
+   "Acelera y gira hacia el lado al que el viento empuja el auto"
   ],
   "correcta": 1,
   "explicacion": "Se necesita control para compensar el empuje lateral.",

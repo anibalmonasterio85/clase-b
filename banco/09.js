@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "Participas sin culpa en un choque con heridos. ¿Qué obligaciones tienes?",
+  "pregunta": "Usted participa en un siniestro con lesionados, aunque no lo haya causado. ¿Qué está obligado a hacer?",
   "alternativas": [
-   "Seguir si el otro causó el choque",
-   "Limitarme a dejar mi teléfono",
-   "Parar, ayudar en lo posible y avisar a la policía"
+   "Seguir su camino si el otro conductor reconoce la culpa",
+   "Dejar su número de teléfono y retirarse sin dar aviso",
+   "Detenerse, ayudar en lo que pueda y avisar a Carabineros"
   ],
   "correcta": 2,
   "explicacion": "La obligación también alcanza a quien no causó el hecho.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "Eres el primero en llegar a un siniestro. ¿Cómo reduces el riesgo de otro choque sin exponerte?",
+  "pregunta": "Es la primera persona en llegar a un choque. Si puede hacerlo sin exponerse, ¿cómo advierte del peligro a otros conductores?",
   "alternativas": [
-   "Apago toda señal visible",
-   "Advierto con luces y elementos reflectantes si es seguro",
-   "Me paro en medio de la pista"
+   "Apaga todas las luces para evitar que otros se distraigan",
+   "Usa las luces de emergencia y los dispositivos reflectantes",
+   "Se para en medio de la pista para hacer señas con los brazos"
   ],
   "correcta": 1,
   "explicacion": "Hay que prevenir colisiones posteriores.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "En un auto eléctrico accidentado ves cables naranjos. ¿Qué haces?",
+  "pregunta": "Al acercarse a un auto eléctrico accidentado, ve cables de color naranjo. ¿Cómo debe actuar?",
   "alternativas": [
-   "Los muevo para despejar",
-   "Los desconecto a mano",
-   "Evito tocarlos y doy aviso"
+   "Apartar los cables que estén en el camino",
+   "Desconectar los cables antes de pedir ayuda",
+   "Mantenerse alejado de los cables y avisar a emergencias"
   ],
   "correcta": 2,
   "explicacion": "Identifican líneas de alto voltaje.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "Llamas a emergencias tras un choque. ¿Qué información priorizas?",
+  "pregunta": "Al llamar a los servicios de emergencia después de un choque, ¿qué datos son prioritarios?",
   "alternativas": [
-   "Antigüedad de los autos",
-   "Costo de reparación",
-   "Lugar exacto y cantidad de víctimas"
+   "De qué año son los autos que participaron en el choque",
+   "Cuánto costará reparar los vehículos involucrados",
+   "Dónde ocurrió y cuántas personas están afectadas"
   ],
   "correcta": 2,
   "explicacion": "Los equipos necesitan localizar el hecho y dimensionar la ayuda.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "Hay personas heridas y necesitas asistencia del SAMU en Chile. ¿A qué número llamas?",
+  "pregunta": "¿Qué número debe marcar en Chile para pedir una ambulancia del SAMU si hay personas heridas en un siniestro?",
   "alternativas": [
-   "131",
-   "132",
-   "133"
+   "El 131",
+   "El 132",
+   "El 133"
   ],
   "correcta": 0,
   "explicacion": "El 131 corresponde al SAMU. Bomberos atiende en el 132 y Carabineros en el 133.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 136,
   "tipo": "unica",
-  "pregunta": "Alguien prende un cigarrillo junto a un choque de autos a combustión. ¿Qué haces?",
+  "pregunta": "Alguien enciende un cigarrillo junto a dos autos a bencina que acaban de chocar. ¿Qué hace usted?",
   "alternativas": [
-   "Lo uso para iluminar",
-   "Le pido apagarlo y evito fuentes de fuego",
-   "Lo permito si no se ven llamas"
+   "Le indica que puede fumar si ya están apagados los motores",
+   "Le pide que lo apague y evita que se encienda fuego cerca",
+   "Lo deja fumar si no se ven llamas en los vehículos"
   ],
   "correcta": 1,
   "explicacion": "Existe peligro de incendio después del choque.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 137,
   "tipo": "unica",
-  "pregunta": "Un herido está en un sitio seguro y se aproxima la ambulancia. ¿Lo cambias de lugar?",
+  "pregunta": "Una persona lesionada está en un lugar seguro y la ambulancia viene en camino. ¿Conviene moverla mientras llega la ayuda?",
   "alternativas": [
-   "No, espero al equipo de salud",
-   "Sí, para despejar más rápido",
-   "Sí, para comprobar si camina"
+   "No, debe esperar las indicaciones del personal de salud",
+   "Sí, debe trasladarla para despejar antes el lugar",
+   "Sí, debe ayudarla a ponerse de pie para ver si puede caminar"
   ],
   "correcta": 0,
   "explicacion": "Moverlo sin autorización puede agravar lesiones salvo peligro vital inminente.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 138,
   "tipo": "unica",
-  "pregunta": "Un camión con carga peligrosa sufre un siniestro. ¿Dónde te sitúas?",
+  "pregunta": "Un camión con carga peligrosa acaba de volcar. Teniendo en cuenta el viento, ¿dónde debe ubicarse usted?",
   "alternativas": [
-   "Lejos y fuera del flujo de aire que viene del camión",
-   "Donde el viento traiga los vapores hacia mí",
-   "Junto a la fuga"
+   "A distancia, donde el viento no arrastre los vapores hacia usted",
+   "A distancia, donde reciba el viento que viene del camión",
+   "Cerca del lugar de la fuga para comprobar qué se derramó"
   ],
   "correcta": 0,
   "explicacion": "Mantén distancia y evita la exposición a sustancias transportadas por el viento.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 138,
   "tipo": "unica",
-  "pregunta": "Desde un lugar seguro distingues el rótulo de un camión accidentado. ¿Qué dato transmites?",
+  "pregunta": "Desde un lugar seguro alcanza a leer los rótulos de un camión con carga peligrosa que chocó. ¿Qué información de esos rótulos sirve a emergencias?",
   "alternativas": [
-   "El color de la cabina solamente",
-   "La marca de los neumáticos",
-   "La identificación de la carga peligrosa"
+   "De qué color es la cabina del camión",
+   "Qué marca de neumáticos usa el camión",
+   "Qué sustancia o material peligroso lleva el camión"
   ],
   "correcta": 2,
   "explicacion": "El material determina precauciones de los equipos de emergencia.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 138,
   "tipo": "unica",
-  "pregunta": "Sin formación sanitaria, ¿cómo proteges del frío a una persona lesionada mientras llega ayuda?",
+  "pregunta": "No tiene formación en primeros auxilios y una persona lesionada siente frío. ¿Qué puede hacer mientras llega el equipo de salud?",
   "alternativas": [
-   "Le quito toda la ropa para inspeccionar",
-   "La hago correr para entrar en calor",
-   "La abrigo con una manta sin desvestirla"
+   "Desvestirla para buscar otras lesiones antes de abrigarla",
+   "Pedirle que camine un poco para entrar en calor",
+   "Cubrirla con una frazada sin quitarle la ropa"
   ],
   "correcta": 2,
   "explicacion": "El libro aconseja abrigar y esperar atención especializada.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "Compras un automóvil usado. ¿Dónde debe quedar inscrito a tu nombre?",
+  "pregunta": "Acaba de comprar un auto usado. ¿Dónde debe solicitar que lo inscriban a su nombre?",
   "alternativas": [
-   "Solo en la municipalidad",
-   "En el registro del Servicio de Registro Civil e Identificación",
-   "En la aseguradora exclusivamente"
+   "En la municipalidad que otorgó el permiso de circulación",
+   "En el Registro de Vehículos Motorizados del Registro Civil",
+   "En la compañía donde se contrató el seguro obligatorio"
   ],
   "correcta": 1,
   "explicacion": "La inscripción relaciona al vehículo con su propietario.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "Una automotora ofrece entregar un auto nuevo sin patentes para instalarlas después. ¿Qué corresponde?",
+  "pregunta": "Al comprar un auto nuevo le proponen entregárselo sin las placas patente y ponerlas después. ¿Qué corresponde según la Ley Patente Cero Días?",
   "alternativas": [
-   "Circular una semana con la factura",
-   "Usar placas de otro auto",
-   "Exigir la entrega con las placas instaladas"
+   "Que usted circule una semana solo con la factura de compra",
+   "Que use las placas de su auto anterior mientras llegan las nuevas",
+   "Que la automotora se lo entregue con las patentes instaladas"
   ],
   "correcta": 2,
   "explicacion": "La norma Patente Cero Días exige entrega con placas.",
@@ -196,11 +196,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "¿Ante qué entidad pagas anualmente el permiso de circulación?",
+  "pregunta": "¿Dónde se paga cada año el permiso de circulación de un automóvil?",
   "alternativas": [
-   "Municipalidad",
-   "Planta de revisión técnica",
-   "Registro Civil"
+   "En la municipalidad",
+   "En la planta de revisión técnica",
+   "En el Registro Civil"
   ],
   "correcta": 0,
   "explicacion": "Es un impuesto municipal anual.",
@@ -212,11 +212,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "Un siniestro lesiona a un peatón y daña una reja. ¿Qué cubre el SOAP entre esos daños?",
+  "pregunta": "En un siniestro resulta herido un peatón y se rompe la reja de una casa. ¿Cuál de esos daños cubre el SOAP?",
   "alternativas": [
-   "Las lesiones del peatón",
-   "Ambos daños materiales y personales",
-   "La reparación de la reja"
+   "Las lesiones que sufrió el peatón",
+   "Las lesiones y la reparación de la reja",
+   "El costo de reparar la reja dañada"
   ],
   "correcta": 0,
   "explicacion": "La cobertura protege a personas, incluidos terceros, con independencia de la culpa.",
@@ -228,11 +228,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "¿Qué documento de la aseguradora acredita el SOAP para obtener el permiso?",
+  "pregunta": "Al sacar el permiso de circulación, ¿con qué documento de la aseguradora acredita que tiene el SOAP?",
   "alternativas": [
-   "Informe del taller",
-   "Presupuesto de reparación",
-   "Certificado de la póliza"
+   "Con el informe del taller que revisó el auto",
+   "Con una cotización del seguro para ese año",
+   "Con el certificado de la póliza del seguro obligatorio"
   ],
   "correcta": 2,
   "explicacion": "Debe acreditarse la cobertura obligatoria anual.",
@@ -244,11 +244,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 139,
   "tipo": "unica",
-  "pregunta": "¿Qué grupo contiene solo elementos de la revisión técnica?",
+  "pregunta": "¿Cuál de estos grupos incluye solo elementos que se controlan en la revisión técnica?",
   "alternativas": [
-   "Dirección, frenos y luces",
-   "Frenos, radio y transmisión",
-   "Tapicería, neumáticos y dirección"
+   "El sistema de dirección, los frenos y las luces",
+   "Los frenos, la radio y la caja de cambios",
+   "El tapiz de los asientos, los neumáticos y la dirección"
   ],
   "correcta": 0,
   "explicacion": "La revisión comprueba sistemas relevantes para circular.",
@@ -260,11 +260,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 140,
   "tipo": "unica",
-  "pregunta": "Quieres planificar la revisión según el calendario ordinario. ¿Qué dato de la patente consultas?",
+  "pregunta": "Para saber en qué mes le toca la revisión técnica según el calendario habitual, ¿qué parte de la patente debe mirar?",
   "alternativas": [
-   "Número de letras",
-   "Primera letra",
-   "Último dígito"
+   "La cantidad de letras de la patente",
+   "La primera letra de la patente",
+   "El último número de la patente"
   ],
   "correcta": 2,
   "explicacion": "Comprueba el calendario vigente en prt.cl.",
@@ -276,11 +276,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 140,
   "tipo": "unica",
-  "pregunta": "Tu auto nuevo tiene Certificado de Homologación Individual. ¿Qué acredita?",
+  "pregunta": "¿Qué acredita el Certificado de Homologación Individual de un auto nuevo?",
   "alternativas": [
-   "Cumplimiento de normas de emisiones y seguridad",
-   "Cobertura de daños propios",
-   "Pago perpetuo del permiso"
+   "Que cumple las normas de seguridad y emisiones vigentes",
+   "Que tiene un seguro que cubre los daños del propio vehículo",
+   "Que ya pagó los permisos de circulación de los próximos años"
   ],
   "correcta": 0,
   "explicacion": "El certificado se refiere a exigencias técnicas vigentes.",
@@ -292,11 +292,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 141,
   "tipo": "unica",
-  "pregunta": "Un tribunal retuvo tu licencia. ¿Qué documento puede reemplazarla mientras esté vigente?",
+  "pregunta": "Si le retuvieron la licencia de conducir, ¿qué documento puede presentar en su lugar mientras esté vigente?",
   "alternativas": [
-   "Permiso provisional del tribunal",
-   "Una foto antigua de la licencia",
-   "El comprobante del SOAP"
+   "Un permiso provisional otorgado por el tribunal",
+   "Una fotografía de la licencia que le retuvieron",
+   "Un comprobante de pago del seguro obligatorio"
   ],
   "correcta": 0,
   "explicacion": "El libro también menciona la boleta de citación al juzgado.",
@@ -308,11 +308,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 141,
   "tipo": "unica",
-  "pregunta": "Recibes un mensaje mientras esperas luz roja. ¿Puedes escribir una respuesta en el celular?",
+  "pregunta": "Está esperando que cambie la luz roja. Según la Ley No Chat, ¿puede tomar el celular para contestar un mensaje?",
   "alternativas": [
-   "No, la prohibición sigue durante la espera",
-   "Sí, usando solo una mano",
-   "Sí, mientras no avance"
+   "No, la prohibición también rige mientras espera la luz verde",
+   "Sí, si escribe con una mano y mantiene la otra en el volante",
+   "Sí, porque el auto está momentáneamente detenido"
   ],
   "correcta": 0,
   "explicacion": "La Ley No Chat incluye detenciones propias del tránsito.",
@@ -324,11 +324,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 141,
   "tipo": "unica",
-  "pregunta": "El GPS portátil requiere cambiar el destino en plena marcha. ¿Qué haces si viajas solo?",
+  "pregunta": "Va solo y necesita cambiar la dirección en un GPS portátil. ¿Qué debe hacer para ingresarla manualmente?",
   "alternativas": [
-   "Lo sostengo bajo el volante",
-   "Estaciono en un lugar seguro antes de manipularlo",
-   "Pulso la pantalla en un taco"
+   "Usar el GPS con una mano sin dejar de manejar",
+   "Estacionar en un lugar seguro antes de usar el GPS",
+   "Ingresarla mientras espera que avance el taco"
   ],
   "correcta": 1,
   "explicacion": "La prohibición incluye dispositivos externos de navegación.",
@@ -340,11 +340,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 141,
   "tipo": "unica",
-  "pregunta": "¿Sujetar el teléfono entre hombro y cabeza cuenta como manos libres permitido?",
+  "pregunta": "¿Se considera que usa un sistema de manos libres si sujeta el celular entre la cabeza y el hombro?",
   "alternativas": [
-   "Sí, si la llamada es corta",
-   "No, requiere sostenerlo con el cuerpo",
-   "Sí, quedan libres las manos"
+   "Sí, si la conversación dura menos de un minuto",
+   "No, porque sostiene el teléfono con una parte del cuerpo",
+   "Sí, porque le quedan las dos manos para tomar el volante"
   ],
   "correcta": 1,
   "explicacion": "La sujeción corporal no cumple las condiciones.",
@@ -356,11 +356,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 142,
   "tipo": "unica",
-  "pregunta": "A los 17 años, además de los demás requisitos, ¿qué necesitas para optar excepcionalmente a clase B?",
+  "pregunta": "Además de los requisitos generales, ¿qué se exige para obtener la licencia Clase B a los 17 años?",
   "alternativas": [
-   "Solo experiencia informal",
-   "Autorización correspondiente y curso aprobado",
-   "Solo permiso verbal de un amigo"
+   "Acreditar que ha practicado con un adulto sin hacer el curso",
+   "Tener la autorización de quien corresponda y aprobar un curso en una escuela de conductores",
+   "Contar con el permiso verbal de un amigo que tenga licencia"
   ],
   "correcta": 1,
   "explicacion": "Se exige autorización familiar o legal y formación en escuela.",
@@ -372,11 +372,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 142,
   "tipo": "unica",
-  "pregunta": "Con licencia excepcional y 17 años, ¿quién debe acompañarte?",
+  "pregunta": "Tiene 17 años y ya obtuvo su licencia Clase B. ¿Quién debe acompañarlo y dónde debe sentarse?",
   "alternativas": [
-   "Adelante, alguien apto con licencia habilitante de al menos cinco años",
-   "En cualquier asiento, alguien con licencia habilitante hace diez años",
-   "Adelante, alguien con licencia para el mismo auto desde hace tres años"
+   "Adelante, alguien que pueda reemplazarlo y tenga licencia para ese vehículo desde hace al menos cinco años",
+   "En cualquier asiento, alguien que tenga licencia para ese auto desde hace diez años",
+   "Adelante, una persona con licencia para ese auto desde hace tres años"
   ],
   "correcta": 0,
   "explicacion": "Hasta los 18 años debe acompañarte alguien en condiciones de sustituirte y con la antigüedad exigida.",
@@ -388,11 +388,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 142,
   "tipo": "unica",
-  "pregunta": "Tu licencia restringe el horario de manejo. ¿Qué implica?",
+  "pregunta": "En su licencia figura una restricción de horario. ¿Cómo debe tenerla en cuenta al organizar un viaje?",
   "alternativas": [
-   "Debo respetarlo al planificar la ruta",
-   "Puedo ampliarlo con acompañante",
-   "Solo rige en autopistas"
+   "Debe conducir solo dentro del horario autorizado",
+   "Puede manejar fuera del horario si va con otro conductor",
+   "Debe cumplir el horario únicamente si usa autopistas"
   ],
   "correcta": 0,
   "explicacion": "Las restricciones individuales delimitan la autorización.",
@@ -404,11 +404,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 143,
   "tipo": "unica",
-  "pregunta": "Acumulas dos infracciones graves en doce meses. ¿Qué puede ocurrir?",
+  "pregunta": "¿Qué puede ocurrir con su licencia si acumula dos infracciones graves en un período de doce meses?",
   "alternativas": [
-   "Suspensión de la licencia",
-   "Solo una revisión mecánica",
-   "Renovación automática"
+   "Pueden suspenderle la licencia de conducir",
+   "Solo le pedirán una nueva revisión técnica",
+   "Se le renueva la licencia automáticamente"
   ],
   "correcta": 0,
   "explicacion": "La acumulación también genera suspensión.",
@@ -420,11 +420,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 143,
   "tipo": "unica",
-  "pregunta": "Un accesorio tapa parte de la patente y dificulta leerla. ¿Qué gravedad tiene circular así?",
+  "pregunta": "Un accesorio del auto tapa parte de la placa patente y dificulta identificar el vehículo. ¿Qué tipo de infracción comete al circular así?",
   "alternativas": [
-   "Gravísima",
-   "Leve",
-   "Sin infracción si se ve una letra"
+   "Una falta gravísima",
+   "Una falta leve",
+   "Ninguna, si se alcanza a leer alguna letra"
   ],
   "correcta": 0,
   "explicacion": "Debe poder identificarse completamente la placa.",
@@ -436,11 +436,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 143,
   "tipo": "unica",
-  "pregunta": "Circulas a 75 km/h donde el máximo es 50. ¿Cómo clasifica el libro ese exceso?",
+  "pregunta": "Va a 75 km/h en una zona donde el límite es de 50 km/h. ¿Qué tipo de infracción comete?",
   "alternativas": [
-   "Leve",
-   "Gravísimo",
-   "Menos grave"
+   "Una infracción menos grave",
+   "Una infracción gravísima",
+   "Una infracción grave"
   ],
   "correcta": 1,
   "explicacion": "Los 25 km/h adicionales se ubican en el tramo gravísimo.",
@@ -452,11 +452,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 144,
   "tipo": "unica",
-  "pregunta": "¿Qué defecto basta para cometer una infracción grave aunque las demás ruedas estén bien?",
+  "pregunta": "¿Cuál de estas situaciones constituye una infracción grave aunque las otras tres ruedas estén en buenas condiciones?",
   "alternativas": [
-   "Una llanta con polvo superficial",
-   "Una tapa decorativa rayada",
-   "Un neumático en mal estado"
+   "Circular con polvo en la superficie de una llanta",
+   "Circular con una tapa de rueda rayada",
+   "Circular con un solo neumático en mal estado"
   ],
   "correcta": 2,
   "explicacion": "La exigencia de buen estado alcanza a cada neumático.",
@@ -468,11 +468,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 145,
   "tipo": "unica",
-  "pregunta": "Frenas de emergencia con ABS y sientes pulsaciones en el pedal. ¿Cómo continúas?",
+  "pregunta": "Al frenar de emergencia en un auto con ABS, siente que el pedal vibra. ¿Qué debe hacer?",
   "alternativas": [
-   "Bombeo el pedal rápidamente",
-   "Mantengo la presión firme hasta detenerme",
-   "Suelto el freno por completo"
+   "Pisar y soltar varias veces el pedal del freno",
+   "Seguir pisando con firmeza el freno hasta detenerse",
+   "Quitar por completo el pie del freno al sentir la vibración"
   ],
   "correcta": 1,
   "explicacion": "El temblor leve es normal durante la actuación del ABS.",
@@ -484,11 +484,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 145,
   "tipo": "unica",
-  "pregunta": "En un auto manual, al final de una frenada fuerte, ¿qué evita que se detenga el motor?",
+  "pregunta": "Al final de una frenada fuerte en un auto mecánico, ¿cómo evita que se apague el motor?",
   "alternativas": [
-   "Seleccionar una marcha más alta",
-   "Acelerar contra el freno",
-   "Pisar el embrague antes de parar por completo"
+   "Pasando a una marcha más alta al bajar la velocidad",
+   "Acelerando al mismo tiempo que mantiene pisado el freno",
+   "Pisando el embrague justo antes de que el auto se detenga"
   ],
   "correcta": 2,
   "explicacion": "Desacoplar el motor al final evita que se cale.",
@@ -500,11 +500,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 146,
   "tipo": "unica",
-  "pregunta": "Pierdes los frenos y piensas apagar el motor en movimiento. ¿Por qué evitarlo?",
+  "pregunta": "Si se queda sin frenos mientras conduce, ¿por qué no debe apagar el motor?",
   "alternativas": [
-   "Se perdería la adherencia trasera",
-   "Dejaría el freno de mano bloqueado",
-   "Podría perder asistencia de dirección"
+   "Porque las ruedas traseras perderían el agarre de inmediato",
+   "Porque el freno de mano quedaría bloqueado",
+   "Porque podría dejar de funcionar la dirección asistida"
   ],
   "correcta": 2,
   "explicacion": "Necesitas conservar el control de la trayectoria.",
@@ -516,11 +516,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 146,
   "tipo": "unica",
-  "pregunta": "El pedal se va al fondo sin resistencia. ¿Qué maniobra inicial sugiere el libro ante posible aire en el circuito?",
+  "pregunta": "Al pisar el freno, el pedal llega al fondo sin ofrecer resistencia. Si hay aire en el circuito, ¿qué puede intentar para recuperar presión?",
   "alternativas": [
-   "Poner neutro y acelerar",
-   "Apagar el motor de inmediato",
-   "Presionar y soltar el pedal varias veces"
+   "Poner la caja en neutro y acelerar el motor",
+   "Cortar el contacto para apagar el motor",
+   "Pisar y soltar el freno varias veces seguidas"
   ],
   "correcta": 2,
   "explicacion": "El bombeo puede recuperar presión si hay aire.",
@@ -532,11 +532,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 146,
   "tipo": "unica",
-  "pregunta": "Ante falla total necesitas recurrir al freno de mano mecánico. ¿Cómo lo aplicas?",
+  "pregunta": "Si fallan los frenos y debe recurrir al freno de mano mecánico para detenerse, ¿cómo lo aplica?",
   "alternativas": [
-   "De un tirón al máximo",
-   "Suave y progresivamente",
-   "Solo durante un giro brusco"
+   "De un solo tirón hasta el final del recorrido",
+   "De a poco, aumentando la fuerza con cuidado",
+   "De golpe al comenzar a tomar una curva"
   ],
   "correcta": 1,
   "explicacion": "Una aplicación violenta puede bloquear las ruedas.",
@@ -548,11 +548,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 147,
   "tipo": "unica",
-  "pregunta": "El escape emite humo negro persistente. ¿Qué problema sugiere?",
+  "pregunta": "Sale humo negro de forma continua por el tubo de escape. ¿Qué podría estar fallando?",
   "alternativas": [
-   "Desgaste de las pastillas de freno",
-   "Combustión deficiente",
-   "Condensación normal en frío"
+   "El sistema de frenos por desgaste de las pastillas",
+   "La combustión del motor",
+   "La eliminación del vapor de agua al arrancar en frío"
   ],
   "correcta": 1,
   "explicacion": "Revisa, entre otros elementos, filtro de aire e inyección.",
@@ -564,11 +564,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 147,
   "tipo": "unica",
-  "pregunta": "El humo del escape adquiere un tono azul. ¿Qué consumo anormal sospechas?",
+  "pregunta": "El humo que sale por el escape tiene un tono azulado. ¿Qué líquido podría estar consumiendo el motor en exceso?",
   "alternativas": [
-   "Líquido de frenos",
-   "Líquido lavaparabrisas",
-   "Aceite del motor"
+   "Líquido del circuito de frenos",
+   "Líquido del lavaparabrisas",
+   "Aceite de motor"
   ],
   "correcta": 2,
   "explicacion": "La quema de aceite puede producir ese color.",
@@ -580,11 +580,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 147,
   "tipo": "unica",
-  "pregunta": "Con el motor ya caliente persiste humo blanco. ¿Qué conviene descartar?",
+  "pregunta": "Aunque el motor ya alcanzó su temperatura normal, sigue saliendo humo blanco por el escape. ¿Qué conviene revisar?",
   "alternativas": [
-   "Falla del señalizador",
-   "Condensación de arranque como única explicación",
-   "Fuga de refrigerante al interior del motor"
+   "Si hay una falla en las luces de señalización",
+   "Si se trata solo de la condensación normal del arranque en frío",
+   "Si está entrando líquido refrigerante al motor"
   ],
   "correcta": 2,
   "explicacion": "El vapor inicial en frío tiene una interpretación diferente.",
@@ -596,11 +596,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 147,
   "tipo": "unica",
-  "pregunta": "¿Qué efecto vincula el libro con el dióxido de carbono emitido al conducir?",
+  "pregunta": "¿Qué efecto produce en el medioambiente el dióxido de carbono que emiten los vehículos?",
   "alternativas": [
-   "Aumento del efecto invernadero",
-   "Purificación del aire urbano",
-   "Disminución del calor retenido"
+   "Contribuye al efecto invernadero",
+   "Ayuda a limpiar el aire de las ciudades",
+   "Reduce el calor que retiene la atmósfera"
   ],
   "correcta": 0,
   "explicacion": "El CO₂ contribuye a retener calor en la atmósfera.",
@@ -612,11 +612,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 148,
   "tipo": "unica",
-  "pregunta": "Preparas una ruta larga en auto eléctrico. ¿Cómo decides las paradas de carga?",
+  "pregunta": "Antes de hacer un viaje largo en un auto eléctrico, ¿cómo decide dónde detenerse a cargar la batería?",
   "alternativas": [
-   "Espero a quedarme sin energía",
-   "Comparo autonomía disponible y recorrido",
-   "Uso solo la capacidad nominal sin mirar la batería"
+   "Espera a que la batería se agote para buscar un cargador",
+   "Compara la autonomía que le queda con las distancias del viaje",
+   "Se guía solo por la capacidad de la batería cuando está llena"
   ],
   "correcta": 1,
   "explicacion": "Conviene verificar la carga y planificar antes de salir.",
@@ -628,11 +628,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 148,
   "tipo": "unica",
-  "pregunta": "Estacionas un eléctrico para cargarlo. ¿Cómo dispones el cable?",
+  "pregunta": "Al conectar un auto eléctrico al cargador, ¿cómo debe dejar el cable?",
   "alternativas": [
-   "Cruzando la zona de paso",
-   "Debajo de una rueda",
-   "Protegido para que no lo pisen ni dañen"
+   "Atravesado en el lugar por donde pasa la gente",
+   "Bajo una de las ruedas para que no se mueva",
+   "En un lugar donde no lo pisen ni se dañe"
   ],
   "correcta": 2,
   "explicacion": "La ubicación debe evitar deterioro del cable.",
@@ -644,11 +644,11 @@ banco.push(...[
   "capitulo": 9,
   "pagina": 148,
   "tipo": "unica",
-  "pregunta": "Tu vehículo eléctrico necesita grúa. ¿Cómo eliges el procedimiento de remolque?",
+  "pregunta": "Su auto eléctrico necesita que lo traslade una grúa. ¿Cómo sabe qué método de remolque corresponde?",
   "alternativas": [
-   "Asumo uno igual para todos",
-   "Lo decido solo según el color de la etiqueta",
-   "Consulto el indicado para ese modelo"
+   "Usando el mismo método para todos los autos eléctricos",
+   "Guiándose únicamente por el color de la etiqueta del auto",
+   "Revisando las instrucciones para ese modelo de vehículo"
   ],
   "correcta": 2,
   "explicacion": "La forma de traslado depende del diseño del vehículo.",

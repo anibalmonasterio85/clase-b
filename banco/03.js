@@ -4,11 +4,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 33,
   "tipo": "unica",
-  "pregunta": "Aprendiste las señales de memoria. ¿Qué falta para una educación vial completa?",
+  "pregunta": "Una persona conoce todas las señales de tránsito. Además de eso, ¿qué necesita para tener una buena educación vial?",
   "alternativas": [
-   "Practicar valores y hábitos de respeto",
-   "Conocer todas las marcas de autos",
-   "Memorizar las calles principales"
+   "Aprender a respetar a los demás y actuar con consideración",
+   "Saber reconocer cada modelo de vehículo que circula",
+   "Conocer de memoria las calles de su comuna"
   ],
   "correcta": 0,
   "explicacion": "La convivencia incluye actitudes además de conocimientos.",
@@ -20,11 +20,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 33,
   "tipo": "unica",
-  "pregunta": "Un tramo familiar te parece inofensivo. ¿Qué sesgo debes vigilar?",
+  "pregunta": "Usted pasa todos los días por la misma calle y siente que allí nada puede salir mal. ¿Qué error podría estar cometiendo?",
   "alternativas": [
-   "Subestimar el riesgo real",
-   "Conocer demasiado bien la ruta",
-   "Sobreestimar siempre el peligro"
+   "Creer que corre menos riesgo del que realmente hay",
+   "Pensar que el camino es más peligroso de lo que es",
+   "Confundir el tiempo del viaje con la distancia recorrida"
   ],
   "correcta": 0,
   "explicacion": "La percepción subjetiva suele quedar bajo el riesgo efectivo.",
@@ -36,11 +36,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 33,
   "tipo": "unica",
-  "pregunta": "Alguien adelanta donde está prohibido para demostrar destreza. ¿Qué está ignorando?",
+  "pregunta": "Un conductor adelanta en un lugar prohibido para mostrar lo bien que maneja. ¿Qué consecuencia de su conducta debería preocuparle más?",
   "alternativas": [
-   "Solo el desgaste mecánico",
-   "El peligro que genera para otros",
-   "La opinión del taller"
+   "Desgasta los neumáticos antes de tiempo",
+   "Pone en peligro a los demás usuarios de la vía",
+   "Obliga al motor a trabajar a más revoluciones"
   ],
   "correcta": 1,
   "explicacion": "La habilidad percibida no elimina el riesgo compartido.",
@@ -52,11 +52,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 33,
   "tipo": "unica",
-  "pregunta": "Según el libro, ¿qué interviene en cerca de nueve de cada diez siniestros con víctimas?",
+  "pregunta": "Según el libro, ¿qué factor está presente en cerca del 90 % de los siniestros con víctimas?",
   "alternativas": [
-   "Frenos defectuosos",
-   "Fallas del pavimento",
-   "Errores humanos"
+   "Las fallas del sistema de frenos",
+   "El mal estado de la calzada",
+   "Las fallas humanas"
   ],
   "correcta": 2,
   "explicacion": "La conducta humana es central en la prevención.",
@@ -68,11 +68,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 34,
   "tipo": "unica",
-  "pregunta": "Avanzas esperando que quienes vienen de frente respeten su pista. ¿Qué principio aplicas?",
+  "pregunta": "Cuando usted conduce, espera que los vehículos que vienen de frente respeten su pista. ¿Cómo se llama el principio en que se basa esa expectativa?",
   "alternativas": [
-   "Confianza",
-   "Prioridad absoluta",
-   "Competencia"
+   "Principio de confianza",
+   "Derecho preferente de paso",
+   "Principio de competencia"
   ],
   "correcta": 0,
   "explicacion": "La circulación se apoya en expectativas de cumplimiento mutuo.",
@@ -84,11 +84,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 34,
   "tipo": "unica",
-  "pregunta": "En una calle vacía sin fiscalización, ¿por qué respetar igualmente las normas?",
+  "pregunta": "En un cruce sin fiscalización y con poco tránsito, ¿por qué es igual de importante respetar las señales?",
   "alternativas": [
-   "Para prevenir daños aunque nadie sancione",
-   "Solo para proteger el motor",
-   "Porque las multas siempre son automáticas"
+   "Porque un descuido puede causar un siniestro aunque nadie lo multe",
+   "Porque todos los cruces tienen cámaras que registran las infracciones",
+   "Porque las señales de ese cruce solo buscan evitar daños al vehículo"
   ],
   "correcta": 0,
   "explicacion": "Una infracción puede afectar a otros aun sin control policial.",
@@ -100,11 +100,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 34,
   "tipo": "unica",
-  "pregunta": "Dormiste poco y estás bajo presión. ¿Qué situación representa esa combinación?",
+  "pregunta": "Usted durmió poco y además está muy estresado. ¿Cómo afecta esa combinación a su conducción?",
   "alternativas": [
-   "Una ventaja en viajes cortos",
-   "Compensación entre cansancio y estrés",
-   "Acumulación de factores de riesgo"
+   "La falta de sueño solo afecta si el viaje es largo",
+   "El estrés compensa la falta de sueño al mantenerlo alerta",
+   "Se suman dos factores que dificultan controlar el auto"
   ],
   "correcta": 2,
   "explicacion": "Ambos pueden perjudicar el control.",
@@ -116,11 +116,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 35,
   "tipo": "unica",
-  "pregunta": "Un conductor espera para incorporarse y parece mirar en tu dirección. ¿Qué supones?",
+  "pregunta": "Un conductor que quiere entrar a su pista mira en dirección a usted. ¿Qué debe tener en cuenta antes de pasar?",
   "alternativas": [
-   "Seguro esperará mi paso",
-   "Podría no haberme visto",
-   "Ya registró mi velocidad"
+   "Puede confiar en que le dejará el paso libre",
+   "Es posible que aún no haya visto su auto",
+   "Puede dar por seguro que ya calculó su velocidad"
   ],
   "correcta": 1,
   "explicacion": "Conviene dejar margen ante errores ajenos.",
@@ -132,11 +132,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 35,
   "tipo": "unica",
-  "pregunta": "Alguien intenta adelantarte en zona permitida. ¿Cómo muestras solidaridad vial?",
+  "pregunta": "Otro auto empieza a adelantarlo en un tramo permitido. ¿Qué conducta ayuda a que lo haga con seguridad?",
   "alternativas": [
-   "Reduzco el espacio libre",
-   "Dejo espacio suficiente para la maniobra",
-   "Lo desafío a pasar más rápido"
+   "Acercarse al auto de adelante para que pase a ambos",
+   "Dejarle espacio para que pueda completar la maniobra",
+   "Aumentar un poco la velocidad para acortar la maniobra"
   ],
   "correcta": 1,
   "explicacion": "Facilitar una maniobra segura ayuda a ambos.",
@@ -148,11 +148,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 35,
   "tipo": "unica",
-  "pregunta": "Vas tarde a una cita. ¿Cómo decides el ritmo del viaje?",
+  "pregunta": "Va atrasado a una cita. ¿Qué debe hacer para llegar sin poner en riesgo a los demás?",
   "alternativas": [
-   "Sigo de cerca al auto más rápido",
-   "Acepto la demora y mantengo un ritmo seguro",
-   "Recupero tiempo en los cruces"
+   "Seguir de cerca al auto que avanza más rápido",
+   "Mantener una velocidad segura aunque llegue tarde",
+   "Tratar de recuperar tiempo al pasar por los cruces"
   ],
   "correcta": 1,
   "explicacion": "La prisa no justifica exponer a otros.",
@@ -164,11 +164,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 35,
   "tipo": "unica",
-  "pregunta": "Tienes preferencia y otro auto parece no detenerse. ¿Cómo aplicas conducción defensiva?",
+  "pregunta": "Usted tiene preferencia en un cruce, pero el otro vehículo parece que no va a parar. ¿Cómo actuaría un conductor a la defensiva?",
   "alternativas": [
-   "Me preparo para evitar el choque",
-   "Mantengo el avance por tener prioridad",
-   "Acelero para imponer mi paso"
+   "Reduciría la velocidad y se prepararía para frenar",
+   "Seguiría a la misma velocidad porque tiene preferencia",
+   "Aceleraría para pasar antes que el otro vehículo"
   ],
   "correcta": 0,
   "explicacion": "La precaución exige anticipar equivocaciones.",
@@ -180,11 +180,11 @@ banco.push(...[
   "capitulo": 3,
   "pagina": 35,
   "tipo": "unica",
-  "pregunta": "Tras una discusión sigues muy alterado. ¿Qué conviene antes de partir?",
+  "pregunta": "Después de una discusión sigue muy enojado y le cuesta concentrarse. ¿Qué le conviene hacer antes de conducir?",
   "alternativas": [
-   "Conducir más rápido para distraerme",
-   "Salir para descargar tensión",
-   "Esperar a recuperar la calma"
+   "Elegir una ruta más rápida para llegar cuanto antes",
+   "Salir de inmediato para distraerse manejando",
+   "Esperar a estar tranquilo y poder concentrarse"
   ],
   "correcta": 2,
   "explicacion": "También importa estar en condiciones mentales adecuadas.",
