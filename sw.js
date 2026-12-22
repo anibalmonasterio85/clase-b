@@ -1,8 +1,12 @@
 const PREFIX='ruta-b-'+self.registration.scope+'-';
-const CACHE=PREFIX+'1.0';
+const CACHE=PREFIX+'2.0';
 const ASSETS=['./','./index.html','./style.css','./app.js','./motor.js','./senales.js','./ruta.svg','./icon.svg','./manifest.webmanifest','./icon-192.png','./icon-512.png','./libro.pdf',
  ...Array.from({length:11},(_,i)=>'./banco/'+String(i+1).padStart(2,'0')+'.js')];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+ const cache=await caches.open(CACHE);
+ await cache.addAll(ASSETS.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
+ await self.skipWaiting();
+})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);
  await self.clients.claim();

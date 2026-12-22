@@ -14,6 +14,10 @@ No se localizó un examen oficial de muestra para Clase B en los dos portales co
 
 La práctica usa selección única con tres alternativas y corrección al entregar. En estudio y repaso se corrige al responder. La mezcla de capítulos, la prioridad de errores y preguntas nuevas, las ilustraciones y las explicaciones son propias. Los SVG son esquemas educativos basados en las páginas 150 a 155. El simulador no está avalado por CONASET.
 
+## Revisión del lenguaje
+
+Se reescribieron los 430 enunciados y sus 1.290 alternativas. Las preguntas tratan al postulante de usted y plantean situaciones con vocabulario habitual en Chile. Se mantuvieron los términos técnicos, los identificadores, las páginas de referencia, las claves de respuesta y los criterios de puntuación. Se probó la actualización desde la versión anterior con un error de estudio y un simulacro a medio responder. Ambos se conservaron al recargar sin conexión.
+
 ## Cobertura y pruebas
 
 | Sección | Páginas de contenido | Preguntas | Cupo en el simulacro |
@@ -35,11 +39,11 @@ Se redactaron las soluciones consultando el contenido de las páginas citadas. S
 
 Se revisaron los pares con vocabulario más próximo en los enunciados, las respuestas y las explicaciones. No se identificaron duplicados ni variantes triviales. La similitud léxica no garantiza por sí sola la ausencia de equivalencias semánticas.
 
-Resultados de la ejecución local de validar.cjs y de las pruebas de interfaz en Microsoft Edge con vistas de 320 a 1360 píxeles, servicio local bajo /clase-b/ y desconexión simulada. Se repitieron las pruebas de interfaz para la versión móvil de seis archivos. No se hizo una publicación real ni se ensayó en teléfonos físicos.
+Resultados de la ejecución local de validar.cjs y de las pruebas de interfaz en Microsoft Edge con vistas de 320 a 1360 píxeles, servicio local bajo /clase-b/ y desconexión simulada. Se repitieron las pruebas de interfaz para la versión móvil de seis archivos. Se usaron vistas móviles simuladas. Queda sin comprobar en teléfonos físicos.
 
 ```text
 Preguntas válidas 430 · IDs y enunciados únicos · Sin alternativas repetidas
-Mayor similitud de vocabulario (Jaccard) 0.500 B02-049 / B02-021
+Mayor similitud de vocabulario (Jaccard) 0.500 B10-020 / B10-012
 Señales SVG vinculadas 23
 Los siniestros de tránsito 14
 Los principios de la conducción 63
