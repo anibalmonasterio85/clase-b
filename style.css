@@ -77,7 +77,15 @@ progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress
 .selected b{background:#194ddb;color:white}
 .yes,.no{border-color:currentColor;background:color-mix(in srgb,currentColor 7%,var(--paper))}
 .good,.yes{color:var(--yes)}.bad,.no{color:var(--no)}
-.feedback{margin-top:15px;padding:16px;border-radius:12px}
+.graded{list-style:none;margin:14px 0 0;padding:0;gap:9px}
+.graded .choice{display:flex;align-items:center;overflow-wrap:anywhere}
+.graded b{flex:none}
+.graded .yes b,.graded .no b{background:var(--mark);color:var(--paper)}
+.graded .yes{--mark:var(--yes)}
+.graded .no{--mark:var(--no)}
+.graded strong{display:flex;align-items:center;gap:4px;font-size:.82rem;margin-bottom:3px}
+.graded .ic{width:16px;height:16px;stroke-width:2.6}
+.feedback{margin-top:15px;padding:14px 0 0;border-top:1px solid var(--line);color:var(--ink);background:none}
 .feedback p{color:var(--ink);margin:6px 0 10px}
 .actions{margin-top:21px;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .actions .primary{margin-left:auto}
@@ -118,7 +126,7 @@ dialog .line button{flex:none}dialog>button{width:100%;margin-top:10px}
  .chapter .tile{width:51px;height:51px}.grid{gap:15px 20px}
  .quiz .panel.padded{padding:32px}.choice{padding:16px}
 }
-@media(hover:hover){.chapter:hover,.choice:not(:disabled):hover{border-color:var(--accent)}.primary:not(:disabled):hover{filter:brightness(.94)}nav button:hover,.tools button:hover{background:var(--tint)}.metrics button:hover,.text:hover{color:var(--accent)}}
+@media(hover:hover){.chapter:hover,button.choice:not(:disabled):hover{border-color:var(--accent)}.primary:not(:disabled):hover{filter:brightness(.94)}nav button:hover,.tools button:hover{background:var(--tint)}.metrics button:hover,.text:hover{color:var(--accent)}}
 @media(min-width:580px) and (max-width:940px){.hero:before{background-size:75% auto;mask-image:linear-gradient(90deg,transparent 38%,#000 70%),linear-gradient(transparent 0%,#000 37%);mask-composite:intersect}}
 
 

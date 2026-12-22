@@ -102,9 +102,24 @@ function start(mode,n=0,all=false){
  }
  db.session={mode,n,i:0,items,end:mode==='exam'?Date.now()+2700000:null};save();play()
 }
+function choices(f,graded){
+ const q=porId[f.id];
+ // La letra depende de la posición en este intento. La respuesta se guarda por índice del banco.
+ const rows=f.orden.map((id,i)=>{
+  const picked=f.r===id,letter='<b>'+'ABC'[i]+'</b>',text=q.alternativas[id];
+  if(!graded){
+   return '<button data-a="pick:'+id+'" aria-pressed="'+picked+'" class="choice'+(picked?' selected':'')+'">'+letter+'<span>'+text+'</span>'+(picked?ic('check'):'')+'</button>';
+  }
+  const right=id===q.correcta;
+  const label=right?(picked?'Tu respuesta correcta':'Respuesta correcta'):picked?'Tu respuesta incorrecta':'';
+  const status=label?'<strong>'+ic(right?'check':'close')+label+'</strong>':'';
+  return '<li class="choice'+(right?' yes':picked?' no':'')+'">'+letter+'<span>'+status+text+'</span></li>';
+ }).join('');
+ return graded?'<ol class="choices graded" aria-label="Alternativas en el orden del intento">'+rows+'</ol>':'<div class="choices">'+rows+'</div>';
+}
 function feedback(f){
- const q=porId[f.id],ok=correcta(f);
- return '<div class="feedback '+(ok?'yes':'no')+'"><b>'+(ok?'¡Correcto!':f.r===null?'Sin responder':'Respuesta incorrecta')+'</b>'+(ok?'':'<p><b>Correcta</b> · '+q.alternativas[q.correcta]+'</p>')+'<p>'+q.explicacion+'</p>'+link(q.pagina,'Libro · pág. '+q.pagina)+'</div>'
+ const q=porId[f.id];
+ return '<div class="feedback '+(correcta(f)?'yes':'no')+'"><b>Explicación</b><p>'+q.explicacion+'</p>'+link(q.pagina,'Libro · pág. '+q.pagina)+'</div>'
 }
 function play(keep=false){
  const s=db.session;if(!s)return home();
@@ -112,10 +127,7 @@ function play(keep=false){
  const num=s.items.filter(j=>j.r!==null).length;
  show('play','<div class="quiz"><div class="line">'+btn('leave',ic('back')+' Salir','text')+'<b>'+(exam?'Simulacro':s.mode==='review'?'Repaso':'Estudio')+'</b>'+(exam?'<span class="time">'+ic('clock')+'<b id="clock"></b></span>':'<span>'+num+' de '+s.items.length+'</span>')+'</div>'+
  '<div class="panel padded"><div class="line"><b>Pregunta '+(s.i+1)+' de '+s.items.length+'</b>'+(exam?btn('map',num+(num===1?' respondida ':' respondidas ')+ic('list'),'text'):'')+'</div><progress max="'+s.items.length+'" value="'+num+'"></progress><small>'+capitulos[q.capitulo-1].nombre+'</small>'+
- (q.senal?dibujo(q.senal):'')+'<h2>'+q.pregunta+'</h2><div class="choices">'+f.orden.map((id,i)=>{
- const picked=f.r===id;
- return '<button data-a="pick:'+id+'" aria-pressed="'+picked+'" '+(done?'disabled':'')+' class="choice '+(done?id===q.correcta?'yes':picked?'no':'':picked?'selected':'')+'"><b>'+('ABC'[i])+'</b><span>'+q.alternativas[id]+'</span>'+(done&&id===q.correcta?ic('check'):picked?ic(done?'close':'check'):'')+'</button>'
- }).join('')+'</div>'+(done?feedback(f):'')+
+  (q.senal?dibujo(q.senal):'')+'<h2>'+q.pregunta+'</h2>'+choices(f,done)+(done?feedback(f):'')+
  '<div class="actions">'+(s.i?btn('prev',ic('back')+'Anterior','secondary'):'')+(end?btn(exam?'confirm':'finish',exam?'Entregar':'Ver resultado','primary'):btn('next','Siguiente'+ic('arrow'),'primary')).replace('<button ',!exam&&!done?'<button disabled ':'<button ')+'</div></div>'+(exam?btn('confirm','Finalizar simulacro','text'):'')+'</div>',keep);
  tick();
  if(done&&keep)main.querySelector('.actions').scrollIntoView({block:'nearest'})
@@ -133,7 +145,7 @@ function result(){
  const {items,end,timeout}=last,points=puntaje(items),ok=items.filter(correcta).length;
  const overall=end?(points>=33?'¡Aprobaste!':'Sigue practicando'):'Práctica finalizada';
  show('result','<div class="quiz"><section class="panel center"><h1>'+overall+'</h1><strong class="score">'+points+' / '+(end?38:items.length)+'</strong>'+ (end?' puntos':' aciertos')+'<p>'+(timeout?'Tiempo agotado. ':'')+ok+' correctas · '+(items.length-ok)+' por repasar'+(end?' · Mínimo 33 puntos':'')+'</p><div class="actions">'+btn('home','Inicio','secondary')+(wrong().length?btn('errors','Repasar errores','primary'):btn('study','Seguir estudiando','primary'))+'</div></section><h2>Revisión de respuestas</h2>'+items.map((f,i)=>{
- const q=porId[f.id];return '<details class="panel" '+(!correcta(f)?'open':'')+'><summary><b class="'+(correcta(f)?'good':'bad')+'">'+(i+1)+' · '+(correcta(f)?'Correcta':f.r===null?'Omitida':'Incorrecta')+(f.puntos===2?' · Doble':'')+'</b><p>'+q.pregunta+'</p></summary>'+(q.senal?dibujo(q.senal):'')+'<p>Tu respuesta · '+(q.alternativas[f.r]??'En blanco')+'</p>'+feedback(f)+'</details>'
+  const q=porId[f.id];return '<details class="panel" '+(!correcta(f)?'open':'')+'><summary><b class="'+(correcta(f)?'good':'bad')+'">'+(i+1)+' · '+(correcta(f)?'Correcta':f.r===null?'Omitida':'Incorrecta')+(f.puntos===2?' · Doble':'')+'</b><p>'+q.pregunta+'</p></summary>'+(q.senal?dibujo(q.senal):'')+choices(f,true)+feedback(f)+'</details>'
  }).join('')+'</div>')
 }
 function tick(){

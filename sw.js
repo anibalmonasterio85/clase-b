@@ -1,5 +1,5 @@
 const PREFIX='ruta-b-'+self.registration.scope+'-';
-const CACHE=PREFIX+'2.0';
+const CACHE=PREFIX+'2.1';
 const ASSETS=['./','./index.html','./style.css','./app.js','./motor.js','./senales.js','./ruta.svg','./icon.svg','./manifest.webmanifest','./icon-192.png','./icon-512.png','./libro.pdf',
  ...Array.from({length:11},(_,i)=>'./banco/'+String(i+1).padStart(2,'0')+'.js')];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
